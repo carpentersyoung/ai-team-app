@@ -1,6 +1,6 @@
 {
   "schema_version": 3.14,
-  "updated_at": "2027-01-01T06:40:00+09:00",
+  "updated_at": "2027-01-01T06:44:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -107,6 +107,11 @@
       "id": "instinct_email_only_hold_20270101",
       "date": "2027-01-01",
       "rule": "해결됨(2027-01-01 06:40): 공식 지시 채널을 ai-team-app/data/directives.json 하나로 확정. 메일·Drive 단독 지시 금지, 반드시 data/directives.json에 push. (선행 보안 조치: 12/26 노출 GitHub 토큰 폐기·교체)"
+    },
+    {
+      "id": "specific_working_title_rule_20270101",
+      "date": "2027-01-01",
+      "rule": "글감·쇼츠 주제 목록을 작성할 때는 낚시성·두루뭉술한 제목 금지. '대상 + 원인/상황 + 해결 방법'이 1초 만에 보이는 명확한 작업 제목으로 먼저 저장하고, 재미있는 최종 공개 제목은 제작·발행 직전에 별도로 변경한다."
     }
   ],
   "live_switches": {
