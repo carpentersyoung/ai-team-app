@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="color-scheme" content="dark">
-  <title>AI 팀 관리 앱 · v3.0 LIVE</title>
+  <title>AI 팀 관리 앱 · v3.1 LIVE</title>
   <meta name="theme-color" content="#08182b">
   <link rel="manifest" href="manifest.json">
   <style>
@@ -163,9 +163,9 @@
     <header class="topbar">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">AI</div>
-        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>v3.0 LIVE · 무중단 운영</span></div>
+        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>v3.1 LIVE · 무중단 운영</span></div>
       </div>
-      <span class="live-tag">LIVE v3.0</span>
+      <span class="live-tag">LIVE v3.1</span>
     </header>
 
     <div class="hero">
@@ -274,13 +274,34 @@
       </div>
     </section>
 
+    <section aria-labelledby="gap-title">
+      <div class="section-head">
+        <div><h2 id="gap-title">🚨 유튜브 실발행 · PAUSE 감시 (v3.1 허점 보완)</h2><p>대표님이 묻기 전에 '오늘 0건 · 0편 방치 · PAUSE 정체'를 앱이 먼저 경고</p></div>
+        <span class="pill red">오늘 0 / 5채널</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>채널 / 라인</th><th>상태 (12/31 09:15)</th><th>허점 · 원인</th><th>자동 조치 규칙</th></tr></thead>
+          <tbody>
+            <tr><td><b>@세상돌아가는꼴tv</b></td><td>오늘 0건 · 12/30 <b>1,670회</b></td><td>다음 편 버퍼 미도착</td><td>10:00 미도착 시 <b>빨간 경보</b></td></tr>
+            <tr><td><b>@justagewell</b></td><td>오늘 0건 · 12/30 <b>786회</b></td><td>벤치마크(09:29)만 도착</td><td>버퍼 1편 상시 유지 강제</td></tr>
+            <tr><td><b>@돈이닿는곳</b></td><td>오늘 0건 · 12/30 <b>39회</b></td><td>다음 편 버퍼 미도착</td><td>Gemini 훅 변형 선행 배정</td></tr>
+            <tr><td><b>@조선야사실록tv</b></td><td><span style="color:#ff8f97;font-weight:800;">0편 방치</span></td><td>개설 후 첫 파일럿 0건</td><td><b>0편/2일↑ 상단 고정 경보</b></td></tr>
+            <tr><td><b>@따라하며배우는AI</b></td><td><span style="color:#ff8f97;font-weight:800;">0편 방치</span></td><td>개설 후 첫 파일럿 0건</td><td><b>0편/2일↑ 상단 고정 경보</b></td></tr>
+            <tr><td><b>롱폼 테스트 3편</b></td><td><span style="color:#ffca3a;font-weight:800;">PAUSE 유지</span></td><td>12/29 16:22 중단 결정 후 재개 GO 없음</td><td><b>PAUSE 24h↑ 해제 여부 자동 표시</b></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p style="margin:8px 2px 0;color:#b6c7da;font-size:11px;">※ 인스팅트가 완전히 멈춘 게 아니라(09:10 티스토리 재고·09:29 벤치마크 문서 도착), <b>문서 조사만 돌고 실제 영상 제작·업로드가 빠지는 사각지대</b>가 핵심 허점이었습니다.</p>
+    </section>
+
     <section aria-labelledby="apps-title">
       <div class="section-head">
         <div><h2 id="apps-title">앱 상태 점검 (5/5 HTTP 200)</h2><p>누르면 실제 배포된 전용 웹 앱으로 바로 이동합니다</p></div>
         <span class="section-count">전부 라이브</span>
       </div>
       <div class="app-grid">
-        <a class="app-row" href="https://carpentersyoung.github.io/ai-team-app/" target="_blank" rel="noopener"><div><strong>AI 팀 관리 앱</strong><small>v3.0 LIVE · 연속성·규칙·분산표</small></div><span class="http-ok">HTTP 200</span></a>
+        <a class="app-row" href="https://carpentersyoung.github.io/ai-team-app/" target="_blank" rel="noopener"><div><strong>AI 팀 관리 앱</strong><small>v3.1 LIVE · 연속성·규칙·분산표</small></div><span class="http-ok">HTTP 200</span></a>
         <a class="app-row" href="https://carpentersyoung.github.io/blog-pipeline-app/" target="_blank" rel="noopener"><div><strong>블로그 자동화 앱</strong><small>배포 완료 · 글별 5단계 플로우</small></div><span class="http-ok">HTTP 200</span></a>
         <a class="app-row" href="https://carpentersyoung.github.io/yt-pipeline-app/" target="_blank" rel="noopener"><div><strong>유튜브 자동화 앱</strong><small>라이브 · 승인 대기 강조</small></div><span class="http-ok">HTTP 200</span></a>
         <a class="app-row" href="https://carpentersyoung.github.io/channel-stats/" target="_blank" rel="noopener"><div><strong>모니터링 앱</strong><small>라이브 · 04:14 KST 자동 sync 복구</small></div><span class="http-ok">HTTP 200</span></a>
