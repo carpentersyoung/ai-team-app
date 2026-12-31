@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.1,
-  "updated_at": "2026-12-31T15:35:00+09:00",
+  "schema_version": 3.11,
+  "updated_at": "2026-12-31T15:48:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -126,5 +126,12 @@
     "root_cause": "approved/ 내 2026-12-31 통과본 0건",
     "shop_1_url": "https://namikko-note.tistory.com",
     "merged_shop_3": "excluded (1호점 통합 완료)"
+  },
+  "app_role_architecture": {
+    "monitoring_app": "channel-stats — 외부 결과판(실제 공개 여부·조회수·좋아요·성장 추이만 표시)",
+    "yt_pipeline_app": "유튜브 공장판 — 일일 목표 쇼츠 5편 대비 오늘/어제 제작·승인 대기·게시 완료·보류(사유 1줄), 숏폼/롱폼 분리, 9:16 인앱 재생",
+    "blog_pipeline_app": "블로그 공장판 — 일일 목표 티스토리 4개(1·2·4·5호점) + 네이버 대비 오늘/어제 작성·검수 대기·게시 완료·보류(사유 1줄), 최근 7일 생산표",
+    "ai_team_app": "AI 팀 총괄 관제 — 공통 스위치(PAUSE/TTS), SSOT 정본, 병목/제약, 한도 분산",
+    "design_rule": "대표님(CEO) 화면에는 기술 용어(LUFS·JSON·끝여운) 제거, 목표 대비 생산량·승인·보류 사유만 표시"
   }
 }
