@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.8,
-  "updated_at": "2026-12-31T15:27:00+09:00",
+  "schema_version": 3.9,
+  "updated_at": "2026-12-31T15:33:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -120,5 +120,11 @@
       "https://raw.githubusercontent.com/carpentersyoung/sourcing-app/main/data/candidates.json"
     ],
     "conflict_rule": "옛날 채팅 기억과 위 JSON이 다르면 무조건 위 JSON이 최신이다. PAUSE/음성/제목을 대표님께 다시 묻지 마라."
+  },
+  "blog_health": {
+    "today_published": 0,
+    "root_cause": "approved/ 내 2026-12-31 통과본 0건",
+    "shop_1_url": "https://namikko-note.tistory.com",
+    "merged_shop_3": "excluded (1호점 통합 완료)"
   }
 }
