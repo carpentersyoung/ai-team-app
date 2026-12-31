@@ -389,7 +389,7 @@
           fetch('data/continuity.json?ts=' + Date.now()).then(r => r.json()),
           fetch('data/quota_snapshot.json?ts=' + Date.now()).then(r => r.json())
         ]);
-        if (cont.active_banner) document.getElementById('active-banner').textContent = cont.active_banner;
+        const bn = document.getElementById('active-banner'); if (bn && cont.active_banner) bn.textContent = cont.active_banner;
         renderPickle(quota, cont);
         if (quota.updated_at) {
           const stamp = quota.updated_at.replace('T', ' ').slice(0, 16);
