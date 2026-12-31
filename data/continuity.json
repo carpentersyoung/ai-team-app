@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.5,
-  "updated_at": "2026-12-31T14:19:00+09:00",
+  "schema_version": 3.6,
+  "updated_at": "2026-12-31T14:39:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -97,5 +97,11 @@
     "stage_2_render": "렌더 워커 1통 1건 직렬 (동시 발주 금지 — 가벼운 문서로 렌더 회피 금지)",
     "stage_3_approval": "yt-pipeline-app 기록 + 대표님 1탭 승인 후 공개",
     "active_job": "joseon_ep1_dolshingnyeo (1a2ca874b607455d, 14:16 발주)"
-  }
+  },
+  "known_constraints": [
+    "기관(학교) 계정 OneDrive·Google Drive는 관리자 승인 제한으로 외부 AI 직접 연결 불가 → 재제안 금지",
+    "자주 쓰는 기관 자료는 개인 Google Drive로 점진 이관하여 AI 팀이 접근",
+    "네이버·카카오·티스토리 로그인/2FA는 고정 IP PC 크롬 원격 접속 유지",
+    "공식 한도 수치가 안 보이는 워커도 과부하 시 가벼운 문서만 처리하고 무거운 렌더를 건너뛰는 패턴 주의(1통 1건 직렬)"
+  ]
 }
