@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.4,
-  "updated_at": "2026-12-31T13:12:00+09:00",
+  "schema_version": 3.5,
+  "updated_at": "2026-12-31T14:19:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -89,5 +89,13 @@
     "task_scheduler": "GeminiAutoRelay (2분 주기)",
     "inbox_path": "team_inbox (*제미나이_지시_*.md -> *_결과_피클최종.md)",
     "proof_file": "20261231_제미나이_지시_연결테스트01_결과_피클최종.md"
+  },
+  "shorts_pipeline_lock": {
+    "status": "ACTIVE",
+    "priority_1": "쇼츠 1편 완주 파이프라인(대본→렌더→일부공개→대표님 1탭 승인) 우선 고정",
+    "stage_1_script": "Gemini (agy 1.5.31, 2분 자동 릴레이) 전담",
+    "stage_2_render": "렌더 워커 1통 1건 직렬 (동시 발주 금지 — 가벼운 문서로 렌더 회피 금지)",
+    "stage_3_approval": "yt-pipeline-app 기록 + 대표님 1탭 승인 후 공개",
+    "active_job": "joseon_ep1_dolshingnyeo (1a2ca874b607455d, 14:16 발주)"
   }
 }
