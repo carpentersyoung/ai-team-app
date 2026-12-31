@@ -1,0 +1,11 @@
+{
+  "name": "AI 팀 관리 앱",
+  "short_name": "AI팀 관리",
+  "description": "AI 팀 통합 통제·한도 분산·무중단 연속 실행·절차 준수 대시보드",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#08182b",
+  "theme_color": "#08182b",
+  "lang": "ko"
+}

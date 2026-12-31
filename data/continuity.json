@@ -1,0 +1,73 @@
+{
+  "schema_version": 3,
+  "updated_at": "2026-12-31T09:05:00+09:00",
+  "mode": "ACTIVE_AUTO_ROUTING",
+  "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
+  "thresholds": {
+    "pickle_save_mode_pct": 20,
+    "pickle_handoff_mode_pct": 0,
+    "member_save_mode_pct": 20,
+    "member_auto_bypass_pct": 10,
+    "quota_stale_minutes": 120,
+    "wip_limit_per_agent": 1,
+    "heartbeat_seconds": 120,
+    "light_task_retry_min": 3,
+    "light_task_handoff_min": 5,
+    "light_task_escalate_min": 10,
+    "heavy_task_stall_handoff_min": 5
+  },
+  "routing_table": [
+    {
+      "work_type": "글감·주제 발굴 / 긴 자료·벤치마크 요약",
+      "primary": "Gemini",
+      "fallback": "인스팅트",
+      "note": "무료·100% 한도 우선 활용 (최종 판단·배포 금지)"
+    },
+    {
+      "work_type": "제목·첫 3초 훅 10개 변형 / 초벌 문안",
+      "primary": "Gemini",
+      "fallback": "몽실이",
+      "note": "Gemini 대량 생성 → 검수 후 최강 1개 선별"
+    },
+    {
+      "work_type": "1차 품질 검수 · AI 티/오타 · 사실 검증",
+      "primary": "몽실이",
+      "fallback": "Gemini (초벌) → 팀장 (최종)",
+      "note": "몽실이 10%↓ 시 자동 우회 · Drive 쓰기 0회 절대 금지"
+    },
+    {
+      "work_type": "TTS · 렌더링 · 수집 · 임시저장 (1통 1건)",
+      "primary": "인스팅트",
+      "fallback": "Claude Code (2027-01-04 합류)",
+      "note": "과적 금지: 동시 지시 대신 완료 영수증 확인 후 다음 1건"
+    },
+    {
+      "work_type": "웹앱 배포 · GitHub push · 자동화 코드",
+      "primary": "Claude Code (2027-01-04 합류)",
+      "fallback": "팀장 (비상 직접 반영) / 인스팅트",
+      "note": "반복 수집·점검은 AI 대신 GitHub Actions(한도 0%) 우선"
+    }
+  ],
+  "root_cause_fixes": [
+    "Gemini(100%) 1순위 적극 분산 — 초벌·요약·제목/훅을 인스팅트에 몰지 않음",
+    "WIP=1건 · 1통 1건 직렬 지시 — 동시 다중 지시 큐 폭발 차단",
+    "2분 하트비트 · 3/5/10분 초고속 Watchdog — 구버전 30·60·90분 폐기",
+    "반복 수집·점검 무인화 — GitHub Actions(AI 한도 0%)로 이관",
+    "2027-01-04 Claude Code 합류 — 코드·배포 전담 및 인스팅트와 5분 상호 백업"
+  ],
+  "when_lead_quota_low_or_zero": {
+    "continue_automatically": [
+      "기승인 작업 마무리 실행",
+      "내부 초안 작성·요약·재렌더 (Gemini + 인스팅트)",
+      "GitHub Actions 자동 수집·push",
+      "05:20 daily_brief_10lines.md 생성"
+    ],
+    "hold_until_owner_approval": [
+      "미승인 유튜브 공개 전환 (쇼츠·롱폼 전체)",
+      "결제·송금",
+      "외부 발송",
+      "영구 삭제"
+    ],
+    "resume_after_0400_reset": "팀장은 daily_brief_10lines.md 1장만 읽고 즉시 복귀"
+  }
+}

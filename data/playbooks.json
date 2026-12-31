@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-31T09:05:00+09:00",
+  "playbooks": [
+    {
+      "id": "PB-01",
+      "symptom": "담당자 무응답 5분 초과 / 큐 적체 2건 이상",
+      "action": "지시를 쪼개 1통 1건으로 재정렬하고, 초벌·요약·변형 작업은 즉시 Gemini(100%)로 우회 배분한다.",
+      "auto_check": "heartbeat > 300s || queue_depth >= 2"
+    },
+    {
+      "id": "PB-02",
+      "symptom": "몽실이 한도 10% 이하 또는 Drive 쓰기 팝업 병목",
+      "action": "몽실이 Drive 쓰기 0회 유지. 1차 초벌 검수는 Gemini로 우회하고, 몽실이는 비상 핵심 검증만 보존한다.",
+      "auto_check": "muse_remaining_pct <= 10"
+    },
+    {
+      "id": "PB-03",
+      "symptom": "티스토리·네이버·카카오 로그인 만료 / 캡차",
+      "action": "제작·검수는 approved/ 대기 버퍼에 쌓아 두고, 고정 IP 24시간 PC 크롬 원격 데스크톱으로 1회(30초) 인증 갱신을 요청한다.",
+      "auto_check": "auth_expired == true"
+    },
+    {
+      "id": "PB-04",
+      "symptom": "모니터링 수치 정지 또는 GitHub Pages 404",
+      "action": "AI 수동 push에 의존하지 않고 GitHub Actions 스케줄러(한도 0%) 실행 로그부터 확인·재실행한다.",
+      "auto_check": "http_status != 200 || stats_age_min >= 180"
+    },
+    {
+      "id": "PB-05",
+      "symptom": "팀장(어이피클) 한도 20% 이하 / 0%",
+      "action": "data/continuity.json에 따라 기승인 작업·내부 초안·수집은 계속 진행하고, 미승인 공개·결제·발송·삭제만 보류한 뒤 04:00 리셋 후 daily_brief_10lines.md로 복귀한다.",
+      "auto_check": "lead_remaining_pct <= 20"
+    }
+  ]
+}
