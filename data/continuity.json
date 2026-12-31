@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.6,
-  "updated_at": "2026-12-31T14:39:00+09:00",
+  "schema_version": 3.8,
+  "updated_at": "2026-12-31T15:27:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -103,5 +103,22 @@
     "자주 쓰는 기관 자료는 개인 Google Drive로 점진 이관하여 AI 팀이 접근",
     "네이버·카카오·티스토리 로그인/2FA는 고정 IP PC 크롬 원격 접속 유지",
     "공식 한도 수치가 안 보이는 워커도 과부하 시 가벼운 문서만 처리하고 무거운 렌더를 건너뛰는 패턴 주의(1통 1건 직렬)"
-  ]
+  ],
+  "live_switches": {
+    "youtube_shorts_pause": "RELEASED (2026-12-31 15:26 대표님 직접 해제)",
+    "youtube_longform_pause": "TEST_3_MOLD_ONLY (거푸집 품질 검증용 3편 · 양산 미정)",
+    "default_tts": "Supertonic 3 M2 (1.1x) = 목소리 1호 (5채널 통일, ElevenLabs 2027-01-25 종료로 신규 사용 금지)",
+    "joseon_ep1_locked_title": "조선시대 돌싱녀의 삶은? 진짜 현실은? (어우동 보류 확정)"
+  },
+  "ssot_mandate": {
+    "rule": "모든 AI 워커는 작업 착수 전 옛날 채팅 기억이 아니라 아래 GitHub 앱 JSON을 최우선 정본(SSOT)으로 읽는다.",
+    "urls": [
+      "https://raw.githubusercontent.com/carpentersyoung/ai-team-app/main/data/continuity.json",
+      "https://raw.githubusercontent.com/carpentersyoung/yt-pipeline-app/main/data/drafts_ready.json",
+      "https://raw.githubusercontent.com/carpentersyoung/yt-pipeline-app/main/data/longform_mold.json",
+      "https://raw.githubusercontent.com/carpentersyoung/blog-pipeline-app/main/index.html",
+      "https://raw.githubusercontent.com/carpentersyoung/sourcing-app/main/data/candidates.json"
+    ],
+    "conflict_rule": "옛날 채팅 기억과 위 JSON이 다르면 무조건 위 JSON이 최신이다. PAUSE/음성/제목을 대표님께 다시 묻지 마라."
+  }
 }
