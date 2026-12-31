@@ -108,7 +108,15 @@
     "youtube_shorts_pause": "RELEASED (2026-12-31 15:26 대표님 직접 해제)",
     "youtube_longform_pause": "TEST_3_MOLD_ONLY (거푸집 품질 검증용 3편 · 양산 미정)",
     "default_tts": "Supertonic 3 M2 (1.1x) = 목소리 1호 (5채널 통일, ElevenLabs 2027-01-25 종료로 신규 사용 금지)",
-    "joseon_ep1_locked_title": "조선시대 돌싱녀의 삶은? 진짜 현실은? (어우동 보류 확정)"
+    "joseon_ep1_locked_title": "조선시대 돌싱녀의 삶은? 진짜 현실은? (어우동 보류 확정)",
+    "default_tts_by_channel": {
+      "@justagewell": "Supertonic 3 M2 (1.1x) — 시니어/중장년 차분·또렷",
+      "@돈이닿는곳": "Supertonic 3 M2 (1.25x) — 빠른 정보·숫자 템포",
+      "@세상돌아가는꼴tv": "Supertonic 3 M2 (1.25x) — 이슈·논쟁 속도감",
+      "@조선야사실록tv": "Supertonic 3 M2 (1.25x) — 야사 썰 텐션 (느림 방지)",
+      "@따라하며배우는AI": "Supertonic 3 M2 (1.25x) — 실전 AI 빠른 호흡"
+    },
+    "updated_at": "2026-12-31T18:35:00+09:00"
   },
   "ssot_mandate": {
     "rule": "모든 AI 워커는 작업 착수 전 옛날 채팅 기억이 아니라 아래 GitHub 앱 JSON을 최우선 정본(SSOT)으로 읽는다.",
