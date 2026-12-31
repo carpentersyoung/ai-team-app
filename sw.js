@@ -1,4 +1,4 @@
-const CACHE = 'ai-team-v329';
+const CACHE = 'ai-team-v330';
 self.addEventListener('install', (e) => {
   self.skipWaiting();
 });
