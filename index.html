@@ -154,53 +154,31 @@
     <header class="topbar">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">AI</div>
-        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>v3.10 LIVE · 무중단 운영</span></div>
+        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>v3.25 · 01/01 정리본</span></div>
       </div>
-      <span class="live-tag">LIVE v3.10</span>
+      <span class="live-tag">v3.25</span>
     </header>
 
-    <div class="hero">
-      <div class="eyebrow">TEAM CONTROL · ZERO SILENT STALL</div>
-      <h1>AI 팀 통합 관제</h1>
-      <p class="hero-copy">오늘(12/31) 실제 상태: 쇼츠 PAUSE 해제됨 · 제미나이 2분 자동 릴레이 LIVE · 블로그 오늘 0편(approved 0건) · 추측 금지·실측 확인 원칙 적용.</p>
-      <div class="banner" role="status">
-        <span class="banner-dot" aria-hidden="true"></span>
-        <div>
-          <strong id="active-banner">쇼츠 PAUSE 해제 완료 · SSOT 정본 연동(v3.10) · 추측 선반영 금지</strong>
-          <p id="banner-sub">5개 사업 앱 바로가기 · 진행 요약 · 팀 상태 통합판</p>
-        </div>
-      </div>
-    </div>
-
     <div class="toolbar">
-      <div class="toolbar-note" id="updated-at">실측 기준 2026-12-31 04:07 KST · 반영 09:05 KST</div>
-      <button class="refresh" id="refresh-btn" type="button">↻ 최신 상태 불러오기</button>
+      <div class="toolbar-note" id="updated-at">실측 2027-01-01 04:09 KST</div>
+      <button class="refresh" id="refresh-btn" type="button">↻ 최신 상태</button>
     </div>
-
-    <nav class="nav" aria-label="영역 이동">
-      <a href="#apps-title">5개 앱</a>
-      <a href="#now-title">현재 업무</a>
-      <a href="#team-title">팀·심전도</a>
-      <a href="#routing-title">자동 분산표</a>
-      <a href="#org-title">조직도</a>
-      <a href="#rules-title">9대 규칙</a>
-    </nav>
 
     <section aria-labelledby="apps-title">
       <div class="section-head">
-        <div><h2 id="apps-title">앱 상태 점검 (5/5 HTTP 200)</h2><p>누르면 실제 배포된 전용 웹 앱으로 바로 이동합니다</p></div>
-        <span class="section-count">전부 라이브</span>
+        <div><h2 id="apps-title">5개 앱 바로가기</h2></div>
+        <span class="section-count">5/5 · 200</span>
       </div>
-      <div class="app-grid">
-        <a class="app-row" href="https://carpentersyoung.github.io/ai-team-app/" target="_blank" rel="noopener"><div style="display:flex;align-items:center;gap:10px;"><img src="https://carpentersyoung.github.io/ai-team-app/icon-192.png" alt="AI 팀 관리" width="32" height="32" style="border-radius:8px;flex-shrink:0;" /><div><strong>AI 팀 관리 앱</strong><small>조직도 · 규칙 · 한도 실측</small></div></div><span class="http-ok">200</span></a>
-        <a class="app-row" href="https://carpentersyoung.github.io/blog-pipeline-app/" target="_blank" rel="noopener"><div style="display:flex;align-items:center;gap:10px;"><span style="width:32px;height:32px;border-radius:8px;background:#1d2b44;border:1px solid #e8bb3d;color:#e8bb3d;font-weight:900;font-size:14px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;">B</span><div><strong>블로그 자동화 앱</strong><small>1~7강 · 50편 글감 · 임시저장</small></div></div><span class="http-ok">200</span></a>
-        <a class="app-row" href="https://carpentersyoung.github.io/yt-pipeline-app/app/" target="_blank" rel="noopener"><div style="display:flex;align-items:center;gap:10px;"><img src="https://carpentersyoung.github.io/yt-pipeline-app/app/icons/icon-192.png" alt="유튜브 자동화" width="32" height="32" style="border-radius:8px;flex-shrink:0;" /><div><strong>유튜브 자동화 앱</strong><small>승인 대기 · 9:16 미리보기</small></div></div><span class="http-ok">200</span></a>
-        <a class="app-row" href="https://carpentersyoung.github.io/channel-stats/" target="_blank" rel="noopener"><div style="display:flex;align-items:center;gap:10px;"><img src="https://carpentersyoung.github.io/channel-stats/icon-192.png" alt="모니터링" width="32" height="32" style="border-radius:8px;flex-shrink:0;" /><div><strong>모니터링 앱</strong><small>실제 조회수 · 구독자 결과판</small></div></div><span class="http-ok">200</span></a>
-        <a class="app-row" href="https://carpentersyoung.github.io/sourcing-app/" target="_blank" rel="noopener"><div style="display:flex;align-items:center;gap:10px;"><img src="https://carpentersyoung.github.io/sourcing-app/app/icons/icon-192.png" alt="위탁판매 소싱" width="32" height="32" style="border-radius:8px;flex-shrink:0;" /><div><strong>위탁판매 소싱 앱</strong><small>도매매 API · 마진 판정</small></div></div><span class="http-ok">200</span></a>
+      <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:8px;text-align:center;">
+        <a href="https://carpentersyoung.github.io/ai-team-app/" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);"><img src="https://carpentersyoung.github.io/ai-team-app/icon-192.png" alt="AI" width="44" height="44" style="border-radius:11px;" /><span style="font-size:11px;font-weight:700;white-space:nowrap;">AI</span></a>
+        <a href="https://carpentersyoung.github.io/blog-pipeline-app/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);"><span style="width:44px;height:44px;border-radius:11px;background:#1d2b44;border:1px solid #e8bb3d;color:#e8bb3d;font-weight:900;font-size:18px;display:inline-flex;align-items:center;justify-content:center;">B</span><span style="font-size:11px;font-weight:700;white-space:nowrap;">블로그</span></a>
+        <a href="https://carpentersyoung.github.io/yt-pipeline-app/app/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);"><img src="https://carpentersyoung.github.io/yt-pipeline-app/app/icons/icon-192.png" alt="유튜브" width="44" height="44" style="border-radius:11px;" /><span style="font-size:11px;font-weight:700;white-space:nowrap;">유튜브</span></a>
+        <a href="https://carpentersyoung.github.io/channel-stats/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);"><img src="https://carpentersyoung.github.io/channel-stats/icon-192.png" alt="모니터링" width="44" height="44" style="border-radius:11px;" /><span style="font-size:11px;font-weight:700;white-space:nowrap;">모니터링</span></a>
+        <a href="https://carpentersyoung.github.io/sourcing-app/" target="_blank" rel="noopener" style="text-decoration:none;color:inherit;display:flex;flex-direction:column;align-items:center;gap:5px;padding:8px 2px;border-radius:12px;background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);"><img src="https://carpentersyoung.github.io/sourcing-app/app/icons/icon-192.png" alt="소싱" width="44" height="44" style="border-radius:11px;" /><span style="font-size:11px;font-weight:700;white-space:nowrap;">소싱</span></a>
       </div>
     </section>
 
-        <section aria-labelledby="now-title">
+    <section aria-labelledby="now-title">
       <div class="section-head">
         <div><h2 id="now-title">📌 현재 진행 업무 (요약)</h2><p>지금 돌아가는 핵심 3줄만 한눈에</p></div>
         <span class="section-count">01/01 06:20</span>
