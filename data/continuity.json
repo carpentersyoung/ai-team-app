@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.3,
-  "updated_at": "2026-12-31T13:06:00+09:00",
+  "schema_version": 3.4,
+  "updated_at": "2026-12-31T13:12:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -78,7 +78,7 @@
       "@조선야사실록tv",
       "@따라하며배우는AI"
     ],
-    "longform_status": "거푸집 품질 검증용 (양산 일정 미정 · PAUSE · 3×3 시트·24MB MP4 통과 목적)",
+    "longform_status": "진행 중 — 3개 시험 영상 제작하며 단일 거푸집(표준 템플릿) 완성 (2026-12-31 대표님 확정)",
     "missing_gap_rule": "매일 10:00 기준 당일 쇼츠 0건 또는 0편 채널 방치 시 상단 빨간 경보 자동 표시"
   },
   "rule_zero_direct_push": "말로 '기억해 둘게요 / team_inbox에 박아 둘게요' 금지 — 대화 합의·주제 후보·규칙 변경 즉시 해당 GitHub 앱 repo에 직접 push하여 반영",
