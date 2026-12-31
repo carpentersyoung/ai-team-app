@@ -1,57 +1,50 @@
 {
-  "updated_at": "2026-12-31T04:07:44+09:00",
-  "note": "quota_all.json 실측 기준 스냅샷 (개인정보 0글자)",
+  "updated_at": "2027-01-01T04:09:06+09:00",
+  "note": "Drive team_inbox/quota_all.json 실측 동기화 (개인정보 0글자)",
   "members": [
     {
       "id": "pickle",
       "name": "어이피클",
-      "remaining_pct": 100,
+      "remaining_pct": 98,
       "cycle": "일간 · 매일 04:00 KST 리셋",
-      "measured_at": "2026-12-31 04:06 KST",
+      "measured_at": "2027-01-01 04:08 KST",
       "stale": false,
       "state": "active",
       "ecg": "green",
-      "current_job": "근본 해결책 적용 · Gemini 적극 분산"
+      "current_job": "신년 1강~7강 + 50편 글감표 완료 · 14:00 통합 개편 대기"
     },
     {
       "id": "gemini",
       "name": "제미나이 (Gemini)",
       "remaining_pct": 100,
-      "cycle": "무료 · 여유 한도 최우선",
-      "measured_at": "2026-12-31 04:07 KST",
+      "cycle": "무료 · 1월 1일 오전 6:18 초기화 (주간 1% 사용, 1월 5일 오후 7:18 초기화)",
+      "measured_at": "2027-01-01 04:08 KST",
       "stale": false,
       "state": "active",
       "ecg": "green",
-      "current_job": "1순위 적극 배정: 글감·요약·제목/훅 10변형·초벌"
+      "current_job": "2분 자동 릴레이 정상 (04:27 GAS 초안 · 05:36 50편 완료)"
     },
     {
       "id": "instinct",
       "name": "인스팅트",
       "remaining_pct": 98.2,
-      "cycle": "일간 · 측정값 확인 필요",
+      "cycle": "일간 · 12/27 구버전(실측 필요)",
       "measured_at": "2026-12-27 04:23 KST",
       "stale": true,
       "state": "stalled",
-      "ecg": "red",
-      "current_job": "무응답 경보(13h+) · WIP=1건 직렬 제한 적용"
+      "ecg": "gray",
+      "current_job": "테슬라 BMW·핸들 수정본 대기 (04:26 재기동 메일 발송)"
     },
     {
       "id": "muse",
       "name": "몽실이 (뮤즈)",
-      "remaining_pct": 9,
-      "cycle": "주간 · 2027-01-01 11:25 KST 리셋",
-      "measured_at": "2026-12-31 04:07 KST",
+      "remaining_pct": 5,
+      "cycle": "주간 · 오늘 11:25 KST 리셋",
+      "measured_at": "2027-01-01 04:09 KST",
       "stale": false,
-      "state": "saving",
-      "ecg": "yellow",
-      "current_job": "자동 분산 중(→ Gemini) · Drive 쓰기 0회"
+      "state": "active",
+      "ecg": "green",
+      "current_job": "11:25 주간 한도 리셋 대기"
     }
-  ],
-  "apps": [
-    { "name": "AI 팀 관리 앱", "url": "https://carpentersyoung.github.io/ai-team-app/", "http": 200, "note": "v3.0 라이브" },
-    { "name": "블로그 자동화 앱", "url": "https://carpentersyoung.github.io/blog-pipeline-app/", "http": 200, "note": "배포 완료" },
-    { "name": "유튜브 자동화 앱", "url": "https://carpentersyoung.github.io/yt-pipeline-app/", "http": 200, "note": "라이브" },
-    { "name": "모니터링 앱", "url": "https://carpentersyoung.github.io/channel-stats/", "http": 200, "note": "자동 sync 복구" },
-    { "name": "소싱 앱", "url": "https://carpentersyoung.github.io/sourcing-app/", "http": 200, "note": "v0.3.2 라이브" }
   ]
 }
