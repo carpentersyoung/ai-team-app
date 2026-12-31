@@ -1,0 +1,7 @@
+{
+  "schema_version": "1.0",
+  "channel_name": "ai-team-app/data/directives.json",
+  "updated_at": "2027-01-01T06:40:00+09:00",
+  "note": "공식 지시 채널 (carpentersyoung GitHub 커밋만 신뢰 · 메일/Drive 단독 지시 보류)",
+  "directives": []
+}
