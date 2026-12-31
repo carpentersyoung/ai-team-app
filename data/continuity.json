@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.9,
-  "updated_at": "2026-12-31T15:33:00+09:00",
+  "schema_version": 3.1,
+  "updated_at": "2026-12-31T15:35:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -102,7 +102,7 @@
     "기관(학교) 계정 OneDrive·Google Drive는 관리자 승인 제한으로 외부 AI 직접 연결 불가 → 재제안 금지",
     "자주 쓰는 기관 자료는 개인 Google Drive로 점진 이관하여 AI 팀이 접근",
     "네이버·카카오·티스토리 로그인/2FA는 고정 IP PC 크롬 원격 접속 유지",
-    "공식 한도 수치가 안 보이는 워커도 과부하 시 가벼운 문서만 처리하고 무거운 렌더를 건너뛰는 패턴 주의(1통 1건 직렬)"
+    "확인되지 않은 추측(숨은 속도 제한 등)을 글감·규칙으로 선반영 금지 — 반드시 직접 질문·실측 확인 후 기록"
   ],
   "live_switches": {
     "youtube_shorts_pause": "RELEASED (2026-12-31 15:26 대표님 직접 해제)",
