@@ -237,11 +237,9 @@
     </section>
 
     <section aria-labelledby="routing-title">
-      <div class="section-head">
-        <div><h2 id="routing-title">자동 업무 분산 기준표</h2><p>대기 큐 2건↑ · 하트비트 5분 정지 · 한도 10%↓ 시 자동 우회</p></div>
-        <span class="section-count">Gemini 1순위</span>
-      </div>
-      <div class="table-wrap">
+      <details style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px 12px;">
+        <summary id="routing-title" style="cursor:pointer;font-weight:700;font-size:13px;color:#dce8f5;">자동 업무 분산 기준표 <span style="color:#8fa3b8;font-weight:500;font-size:11px;">· 눌러서 펼쳐 보기</span></summary>
+        <div style="margin-top:10px;"><div class="table-wrap">
         <table>
           <thead><tr><th>업무 유형</th><th>1순위 담당</th><th>우회 백업</th><th>품질·제약</th></tr></thead>
           <tbody>
@@ -252,7 +250,8 @@
             <tr><td>웹앱 배포 · GitHub push · 코드</td><td>Claude Code (1/4)</td><td>팀장 / Actions</td><td>반복 일은 Actions(0%)</td></tr>
           </tbody>
         </table>
-      </div>
+      </div></div>
+      </details>
     </section>
 
     <section aria-labelledby="org-title">
@@ -285,9 +284,9 @@
     </section>
 
     <section aria-labelledby="rules-title">
-      <div class="section-head">
-        <div><h2 id="rules-title">팀 운영 핵심 9대 규칙 (Decision Log)</h2><p>콘텐츠 세부 규칙은 각 사업 앱으로 분리 · 중복 0건</p></div>
-        <span class="section-count">고정 9건</span>
+      <details style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px 12px;">
+        <summary id="rules-title" style="cursor:pointer;font-weight:700;font-size:13px;color:#dce8f5;">팀 운영 9대 규칙 <span style="color:#8fa3b8;font-weight:500;font-size:11px;">· 눌러서 펼쳐 보기</span></summary>
+        <div style="margin-top:10px;"><span class="section-count">고정 9건</span>
       </div>
       <div class="rules-grid">
         <article class="rule-card"><strong>1. 한도 최우선 (위임 먼저)<span class="tag">고정</span></strong><p>급해도 Gemini·인스팅트·몽실이에 먼저 위임. 불가 시 이유 1줄 + 한도 사용 확인 후 직접 처리.</p></article>
@@ -299,7 +298,8 @@
         <article class="rule-card"><strong>7. 로그인·2FA·캡차 표준 경로<span class="tag">고정</span></strong><p>고정 IP 24시간 PC 크롬 원격 데스크톱으로 1회 유지 (approved/ 대기 버퍼 + 14:00 30초 몰아 처리).</p></article>
         <article class="rule-card"><strong>8. 독립 웹 앱 표준<span class="tag">고정</span></strong><p>GitHub Pages 독립형(PWA)만 제작. 종속 미니 앱 금지.</p></article>
         <article class="rule-card"><strong>9. 보안 · 근거 정직성 · 무중단<span class="tag">고정</span></strong><p>개인정보 0글자, 확인 수치/추정 구분, 전문 용어+한 줄 뜻 병기, <b>data/continuity.json</b> 자동 대행.</p></article>
-      </div>
+      </div></div>
+      </details>
     </section>
 
     <div class="closing"><strong>연속성 계약:</strong> 팀장 한도 20%↓/0% 시에도 기승인 실행·내부 초안·GitHub Actions 수집·05:20 10줄 브리핑은 계속 진행되며, 미승인 공개·결제·발송·삭제만 보류됩니다. (<code>data/continuity.json</code> · <code>data/playbooks.json</code>)</div>
