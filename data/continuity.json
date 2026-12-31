@@ -1,6 +1,6 @@
 {
-  "schema_version": 3.13,
-  "updated_at": "2026-12-31T17:28:30+09:00",
+  "schema_version": 3.14,
+  "updated_at": "2026-12-31T17:32:30+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -150,5 +150,10 @@
     "team_inbox": "G:\\내 드라이브\\3. 나미꼬 컴퍼니\\pickle-tistory-review\\team_inbox",
     "team_inbox_id": "1IqhEieSOlKd5tTs_7Hix9NYMhVnvNmx6",
     "old_removed_name": "2. 블로그 자동화 / 3. 유트브 블로그 위탁판매 (사용 금지)"
+  },
+  "quota_change_20270101": {
+    "event_end": "2026-12-31 크리스마스 한도 2배 이벤트 종료",
+    "effective": "2027-01-01 04:00 KST부터 어이피클 일일 한도 절반(1/2)으로 축소",
+    "policy": "오늘(12/31)까지 복구한 Gemini 2분 자동 릴레이(무료)를 1순위 초벌/요약 엔진으로 최우선 사용하고, 어이피클은 짧은 지휘·검수·최종 저장 영수증(push)만 수행 (1/4 Claude Code 합류 시 부하 분산)"
   }
 }
