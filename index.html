@@ -236,24 +236,6 @@
       </div>
     </section>
 
-    <section aria-labelledby="routing-title">
-      <details style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px 12px;">
-        <summary id="routing-title" style="cursor:pointer;font-weight:700;font-size:13px;color:#dce8f5;">자동 업무 분산 기준표 <span style="color:#8fa3b8;font-weight:500;font-size:11px;">· 눌러서 펼쳐 보기</span></summary>
-        <div style="margin-top:10px;"><div class="table-wrap">
-        <table>
-          <thead><tr><th>업무 유형</th><th>1순위 담당</th><th>우회 백업</th><th>품질·제약</th></tr></thead>
-          <tbody>
-            <tr><td>글감·주제 발굴 / 긴 자료 요약</td><td><b>Gemini (100%)</b></td><td>인스팅트</td><td>최종 판단·배포 금지</td></tr>
-            <tr><td>제목·첫 3초 훅 10개 변형</td><td><b>Gemini (100%)</b></td><td>몽실이</td><td>검수 후 최강 1개 선별</td></tr>
-            <tr><td>1차 품질 검수 · 사실 검증</td><td>몽실이</td><td><b>Gemini → 팀장</b></td><td>몽실이 Drive 쓰기 0회</td></tr>
-            <tr><td>TTS · 렌더 · 수집 · 임시저장</td><td>인스팅트</td><td>Claude Code (1/4)</td><td>WIP=1건 직렬 투입</td></tr>
-            <tr><td>웹앱 배포 · GitHub push · 코드</td><td>Claude Code (1/4)</td><td>팀장 / Actions</td><td>반복 일은 Actions(0%)</td></tr>
-          </tbody>
-        </table>
-      </div></div>
-      </details>
-    </section>
-
     <section aria-labelledby="org-title">
       <div class="section-head">
         <div><h2 id="org-title">조직도 · 역할 분담</h2><p>실선: 보고 체계 · 점선: 5분 자동 백업</p></div>
@@ -275,10 +257,10 @@
         </svg>
         <div class="org-node root"><span class="org-avatar">★</span><div class="org-copy"><strong>대표</strong><small>방향 · 최종 승인</small></div><span class="org-badge">대표</span></div>
         <div class="org-node lead"><span class="org-avatar">피</span><div class="org-copy"><strong>어이피클</strong><small>배분 · 검수 · 브리핑</small></div><span class="org-badge">팀장</span></div>
-        <div class="org-node member one"><span class="org-avatar">인</span><div class="org-copy"><strong>인스팅트</strong><small>TTS · 렌더 · 수집 · WIP=1</small></div><span class="org-badge">반복 공장</span></div>
-        <div class="org-node member two"><span class="org-avatar">몽</span><div class="org-copy"><strong>몽실이 (뮤즈)</strong><small>1차 검수 · Drive 쓰기 0회</small></div><span class="org-badge">검수</span></div>
-        <div class="org-node member three"><span class="org-avatar">제</span><div class="org-copy"><strong>제미나이 (Gemini)</strong><small>1순위 적극 투입 · 무료 100%<br>• 글감·주제 발굴<br>• 긴 자료·경쟁 요약<br>• 제목·훅 10개 변형</small></div><span class="org-badge">1순위 초벌</span></div>
-        <div class="org-node member slot"><span class="org-avatar">C</span><div class="org-copy"><strong>Claude Code</strong><small>2027-01-04 · 코드·배포 전담</small></div><span class="org-badge">예정</span></div>
+        <div class="org-node member one"><span class="org-avatar">인</span><div class="org-copy"><strong>인스팅트</strong><small>TTS · 렌더 · 수집 · 임시저장</small></div><span class="org-badge">제작</span></div>
+        <div class="org-node member two"><span class="org-avatar">몽</span><div class="org-copy"><strong>몽실이 (뮤즈)</strong><small>1차 품질 검수 · 사실 검증</small></div><span class="org-badge">검수</span></div>
+        <div class="org-node member three"><span class="org-avatar">제</span><div class="org-copy"><strong>제미나이 (Gemini)</strong><small>글감 발굴 · 자료 요약 · 초벌</small></div><span class="org-badge">1순위 초벌</span></div>
+        <div class="org-node member slot"><span class="org-avatar">C</span><div class="org-copy"><strong>Claude Code</strong><small>1/4 합류 · 코드·배포 전담</small></div><span class="org-badge">예정</span></div>
         <span class="backup-chip">5분<br>상호<br>백업</span>
       </div>
     </section>
@@ -286,8 +268,7 @@
     <section aria-labelledby="rules-title">
       <details style="background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:12px;padding:10px 12px;">
         <summary id="rules-title" style="cursor:pointer;font-weight:700;font-size:13px;color:#dce8f5;">팀 운영 9대 규칙 <span style="color:#8fa3b8;font-weight:500;font-size:11px;">· 눌러서 펼쳐 보기</span></summary>
-        <div style="margin-top:10px;"><span class="section-count">고정 9건</span>
-      </div>
+        <div style="margin-top:10px;">
       <div class="rules-grid">
         <article class="rule-card"><strong>1. 한도 최우선 (위임 먼저)<span class="tag">고정</span></strong><p>급해도 Gemini·인스팅트·몽실이에 먼저 위임. 불가 시 이유 1줄 + 한도 사용 확인 후 직접 처리.</p></article>
         <article class="rule-card"><strong>2. 되돌리기 힘든 일만 사전 허락<span class="tag">고정</span></strong><p>전화 · 외부 발송 · 결제 · 삭제 · <b>모든 유튜브 공개(쇼츠+롱폼)</b>.</p></article>
