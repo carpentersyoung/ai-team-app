@@ -301,6 +301,22 @@
       "status": "PAUSED",
       "reason": "대표님 결정(2027-01-01 19:54 KST): 네이버 블로그는 자동화 불가로 지속 가능성 없음 → 잠정 중단(PAUSE). 티스토리·유튜브 4채널·위탁판매 3축에 집중.",
       "updated_at": "2027-01-01T19:54:00+09:00"
+    },
+    "youtube_4ch_auto_publish_20270101": {
+      "mode": "AUTO_PUBLISH_AFTER_4STEP_QA",
+      "active_channels": [
+        "@justagewell",
+        "@돈이닿는곳",
+        "@세상돌아가는꼴tv",
+        "@조선야사실록tv"
+      ],
+      "paused_channels": [
+        "@따라하며배우는AI"
+      ],
+      "longform": "OWNER_PRE_APPROVAL",
+      "topic_rule": "반드시 조회수 폭발 바이럴 원본 서베이(URL·조회수 근거) 통과 주제만 제작 — 조회수 높이는 방향으로 지속 진화",
+      "feedback_loop": "대표님은 게시된 유튜브를 보시고 수정 요청 시 사후 피드백 → 즉시 다음 편·게이트에 반영",
+      "updated_at": "2027-01-01T19:55:00+09:00"
     }
   }
 }
