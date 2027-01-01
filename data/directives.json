@@ -202,5 +202,14 @@
     "created_at": "2027-01-01T22:32:00+09:00",
     "title": "sourcing-app 시장가 미확인 0/48 해소: 상위 10건 즉시 네이버/쿠팡 최저가 실측",
     "instruction": "현재 sourcing-app 누적 100건이 모두 verified_sell=null(0/48)로 방치됨. 즉시 우선순위 높은 10건(특히 35408665 5단 시스템선반 등 대표 10건)을 네이버 쇼핑/쿠팡 실제 최저가와 1:1 대조해 verified_sell, compare_url, checked_at, 실제 순기여%를 채워 data/candidates.json과 app/data/candidates.js에 push할 것. (추정가 금지, 비교 불가 상품은 unverified 유지)"
+  },
+  {
+    "id": "sourcing-naver-api-plus-coupang-top10-20270101-2234",
+    "target": "instinct",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2027-01-01T22:34:00+09:00",
+    "title": "sourcing-app 시장가 실측 파이프라인 표준 확정 (네이버 API 전수 + TOP 10 쿠팡 더블체크)",
+    "instruction": "대표님 확정 규칙 반영: (1) 네이버 개발자 센터 무료 쇼핑 검색 API 키(NAVER_CLIENT_ID, NAVER_CLIENT_SECRET) 등록 즉시 GitHub Actions로 전 후보 자동 최저가 실측하도록 스크립트·워크플로 준비. (2) 쿠팡은 대량 크롤링 대신 네이버 실측 통과 상위 TOP 5~10 후보만 1:1 웹 더블체크로 검증해 coupang_sell 필드에 기록."
   }
 ]
