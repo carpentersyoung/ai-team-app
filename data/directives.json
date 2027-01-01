@@ -76,5 +76,11 @@
     "created_at": "2027-01-01T18:28:00+09:00",
     "instruction": "실측 RSS 대조 버그 2건(channel-stats): ① 네이버 블로그(rss.blog.naver.com/3yearsold_cafe.xml) 실제 1순위 최신 글이 '2026-12-31 22:22 | 공짜로 AI 4명 팀 꾸렸습니다 (월 0원 조직도)' 인데 모니터링 앱이 12.22 구버전을 표시 중 → 최신 RSS 재수집·반영해 주세요 ② 티스토리 1호점 RSS 실제 10건인데 '1호점 · 1편'으로 표시되는 파싱/표기 버그를 수정해 주세요.",
     "status": "pending"
+  },
+  {
+    "id": "kakao-cleared-direct-ntfy-20270101-1838",
+    "created_at": "2027-01-01T18:38:00+09:00",
+    "instruction": "① 대표님이 카카오 2단계 인증을 방금 완료하셨습니다(18:36 KST). 티스토리 2호점 GAS v4 발행을 즉시 이어서 마무리해 주세요. ② 앞으로 카카오 2FA·유튜브 본인 인증(BLOCKED_OWNER)이 뜨는 순간 5분 감지기 기다리지 말고 인스팅트에서 직접 https://ntfy.sh/nmko-alert-c45795f57bb1 로 즉시 HIGH 푸시를 쏴 주세요(0초 지연).",
+    "status": "pending"
   }
 ]
