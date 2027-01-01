@@ -185,13 +185,13 @@
       <div class="app-grid">
         <div class="app-row" style="cursor:default;"><div><strong>🎬 유튜브</strong><small>활성 4채널 · 매일 쇼츠 4편 (AI 채널 보류 · 롱폼 PAUSE)</small></div><span class="http-ok">진행</span></div>
         <div class="app-row" style="cursor:default;"><div><strong>📝 블로그</strong><small>티스토리 매일 4편 자동 · 네이버 완성 임시저장</small></div><span class="http-ok">진행</span></div>
-        <div class="app-row" style="cursor:default;"><div><strong>📦 위탁판매</strong><small>PASS 1/15 · 도매매 API 자동 수집 연결 예정(14:00)</small></div><span class="pill warn" style="font-size:10px;padding:3px 7px;">대기</span></div>
+        <div class="app-row" style="cursor:default;"><div><strong>📦 위탁판매</strong><small>PASS 1건 · 도매매 키 등록 완료 · 자동 수집 스크립트 대기</small></div><span class="pill warn" style="font-size:10px;padding:3px 7px;">대기</span></div>
       </div>
     </section>
 
     <section aria-labelledby="team-title">
       <div class="section-head">
-        <div><h2 id="team-title">팀원 상태 · 심전도(ECG) · 남은 한도</h2><p>새 실측에서 가동 확인 시 초록 파형 · 한도 소진·측정 지연은 회색 플랫라인</p></div>
+        <div><h2 id="team-title">팀원 상태 · 심전도(ECG) · 남은 한도</h2><p>초록 파형 = 가동 중 · 회색 선 = 대기·지연</p></div>
         <span id="quota-overall-updated" class="section-count">실측 시각 확인 중</span>
       </div>
       <div class="team-grid">
@@ -318,7 +318,8 @@
     }
 
     function renderPickle(quota, cont) {
-      const row = quota.members?.find(member => member.id === 'pickle');
+      const svc = quota.services && quota.services.pickle;
+      const row = quota.members?.find(member => member.id === 'pickle') || (svc ? Object.assign({id:'pickle', state:(svc.remaining_percent > 0 ? 'active' : 'exhausted'), current_job:'앱 전수 점검·팀 지휘 중'}, svc) : null);
       if (!row) {
         setPickleIdle({badge:'확인 불가 · 대기', message:'피클 실측 자료가 없어 현재 동작을 확인할 수 없습니다.'});
         return;
