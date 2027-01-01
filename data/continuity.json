@@ -418,7 +418,7 @@
       "rule": "지휘자는 인스팅트 1대에 몰아주지 않고, 기획/서베이/설계는 gemini, 초안/일괄검수/재검수는 mongsil, 브라우저/API/업로드/실측은 instinct로 분배한다."
     },
     "focus_2axis_unlimited_20270102": {
-      "updated_at": "2027-01-02T08:16:00+09:00",
+      "updated_at": "2027-01-02T08:19:00+09:00",
       "active": [
         "tistory_4ch",
         "youtube_shorts_4ch"
@@ -431,9 +431,11 @@
       ],
       "daily_cap": "UNLIMITED_AS_MUCH_AS_POSSIBLE",
       "qa_gate": "4-step Cross-QA stays mandatory before auto-publish",
-      "rule": "당분간 위탁판매와 유튜브 롱폼은 정지(PAUSE). 티스토리 4채널과 유튜브 활성 4채널 쇼츠는 4개 단위로 글감·초안·영상 생산 및 검수(approved 적재)까지만 계속하고, 공개 발행은 대표님 해제 지시 전까지 보류(HOLD).",
+      "rule": "당분간 위탁판매·유튜브 롱폼·네이버·AI채널은 정지(PAUSE). 티스토리 4채널과 유튜브 활성 4채널 쇼츠는 4개 단위로 만들고→4단계 검수→즉시 자동 게시를 3회 반복(목표 각 12편 실증).",
       "batch_unit": 4,
-      "publish_mode": "HOLD_BUFFER_ONLY"
+      "publish_mode": "AUTO_PUBLISH_3X4",
+      "target_batches": 3,
+      "target_total_per_axis": 12
     },
     "ai_polling_architecture_20270102": {
       "updated_at": "2027-01-02T08:14:00+09:00",
