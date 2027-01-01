@@ -356,7 +356,8 @@
       "naver_auto": "네이버 개발자 센터 무료 쇼핑 검색 API (일 25,000건, Secrets: NAVER_CLIENT_ID / NAVER_CLIENT_SECRET)로 전수 자동 최저가 실측",
       "coupang_doublecheck": "1차 네이버 통과 상위 TOP 5~10 후보만 인스팅트/어이피클이 웹에서 쿠팡 실판매가 1:1 더블체크",
       "gate": "실측 미완료(verified_sell=null)는 TOP 5·점수 산정·오픈 라인업 진입 금지",
-      "updated_at": "2027-01-01T22:34:00+09:00"
+      "updated_at": "2027-01-01T22:34:00+09:00",
+      "anti_bait_2step": "1차: API 최저가(lprice) 단독 사용 금지 -> 상위 10개 중앙값(중위수) + 동일 규격(가로×세로×단수) 매칭으로 미끼가 제거 | 2차: TOP 5~10 후보는 실제 상세페이지 클릭해 동일 옵션 선택가 + 배송비 포함 실결제가 확인(option_verified=true) 후에만 최종 오픈"
     }
   }
 }
