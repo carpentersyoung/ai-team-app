@@ -193,5 +193,14 @@
     "created_at": "2027-01-01T22:30:00+09:00",
     "title": "sourcing-app 16대 공간 빈 10곳 + 고수요 틈새 키워드(냉장고 틈새/세탁기 위 선반) 우선 수집",
     "instruction": "현재 sourcing-app에는 6/16 공간(100건)만 수집돼 있음. (1) 대표님 지정 고수요 키워드 우선 추가: '냉장고 틈새 수납장', '슬림 틈새 트롤리', '세탁기 위 선반', '세탁실 수납선반' (사이즈·폭 cm 명시형 우선). (2) 빈 10개 공간(거실·현관·책상/데스크테리어·화장대·아이방·원룸틈새·여행·차량/트렁크·공구/창고·반려동물)도 순차 수집해 16/16 공간 채울 것. (3) 반드시 네이버/쿠팡 실제 최저가 verified_sell 대조 후 점수화."
+  },
+  {
+    "id": "sourcing-verify-top10-market-price-now-20270101-2232",
+    "target": "instinct",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2027-01-01T22:32:00+09:00",
+    "title": "sourcing-app 시장가 미확인 0/48 해소: 상위 10건 즉시 네이버/쿠팡 최저가 실측",
+    "instruction": "현재 sourcing-app 누적 100건이 모두 verified_sell=null(0/48)로 방치됨. 즉시 우선순위 높은 10건(특히 35408665 5단 시스템선반 등 대표 10건)을 네이버 쇼핑/쿠팡 실제 최저가와 1:1 대조해 verified_sell, compare_url, checked_at, 실제 순기여%를 채워 data/candidates.json과 app/data/candidates.js에 push할 것. (추정가 금지, 비교 불가 상품은 unverified 유지)"
   }
 ]
