@@ -130,5 +130,11 @@
     "created_at": "2027-01-01T19:15:00+09:00",
     "instruction": "대표님 지시(2027-01-01 19:15 KST): 출조 앱(carpentersyoung/namikko-gajua)에서 VesselFinder(AIS 전용이라 소형 낚시배 미표시)는 맨 아래 접기(<details>)로 내리고, 위에는 '수협 조업정보알리미 최근 촬영 캡처 + 수협 앱에서 실시간 보기' 중심으로 깔끔하게 정리 후 배포·영수증 보고.",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-thumb-required-20270101-1926",
+    "created_at": "2027-01-01T19:26:00+09:00",
+    "instruction": "대표님 UI 확정(2027-01-01 19:26 KST): sourcing-app 누적 1~20위(버튼으로 21~100위 확장) 각 줄에 도매꾹 Open API의 대표 썸네일 URL(thumb 필드)을 반드시 포함해 저장할 것. 현재 UI는 thumb 필드 자동 렌더링 준비 예정.",
+    "status": "pending"
   }
 ]
