@@ -384,6 +384,11 @@
         "몽실이 제작 짧은 AI 영상 클립",
         "간단한 애니메이션 컷"
       ]
+    },
+    "pickle_4app_sync_gate_20270101": {
+      "status": "ACTIVE",
+      "updated_at": "2027-01-01T23:11:00+09:00",
+      "rule": "대화에서 합의·결정된 내용은 대표님께 어디에 넣을지 묻지 말고, 어이피클이 4개 앱(ai-team-app, yt-pipeline-app, blog-pipeline-app, sourcing-app) 중 영향받는 모든 앱을 스스로 판별해 전부 push -> built 확인 -> 커밋 SHA 보고까지 마친 뒤에만 완료라고 말한다."
     }
   }
 }
