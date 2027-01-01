@@ -286,5 +286,15 @@
     "created_at": "2027-01-01T23:08:00+09:00",
     "title": "영상 비주얼 영구 규칙: 엉뚱한 스톡 사진 금지 -> 대사에 100% 맞는 AI 맞춤 그림 생성 허용 (레퍼런스 CJhXogKPmwk)",
     "instruction": "대표님 확정 레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤). 기존 '무조건 실사 사진 1순위' 때문에 대사와 엉뚱하게 안 맞는 스톡 사진이 끼워지는 결함을 금지함. 새 우선순위: (1) 대사에 정확히 맞는 실제 사진이 있으면 사용 (2) 딱 맞는 실사가 없으면 엉뚱한 사진 억지로 넣지 말고, 반드시 대사 장면에 100% 맞는 AI 맞춤 일러스트/그림을 생성해서 삽입 (3) 쇼츠·롱폼 v2 모두 적용, 검수(몽실이)에서 '대사↔이미지 불일치' 즉시 반려. 허용 방식 확장: (a) 대사 맞춤 AI 그림/일러스트 (b) 몽실이로 생성한 짧은 AI 영상 클립 (c) 간단한 애니메이션 컷. (핵심: 엉뚱한 실사 사진보다 대사 일치 100% 우선!)"
+  },
+  {
+    "id": "yt-scene-map-1to1-story-longform-20270101-2324",
+    "target": "gemini",
+    "fallback_target": "instinct",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2027-01-01T23:24:00+09:00",
+    "title": "대사↔장면 1:1 매칭 엔진(scene_map.json) + 스토리형 롱폼(CJhXogKPmwk) 포맷 설계",
+    "instruction": "레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤 — 1인칭 현실 스토리 + 대사 100% 일치 AI 그림 롱폼). 기존 약점(대사와 엉뚱한 사진/단색 텍스트 카드 도배)을 해결하기 위해 모든 쇼츠·롱폼 제작 전 scene_map.json(대사 구간별 visual_type[real_photo|ai_illust|mongsil_clip|animation] + 구체 장면 프롬프트 + 자산 경로)을 필수 생성하고, 몽실이 검수 시 불일치 컷이 1개라도 있으면 즉시 반려할 것. 추가로 스토리형 AI 그림 롱폼 1편 포맷 설계안도 함께 작성(target: gemini, 미수신 시 instinct 분담)."
   }
 ]

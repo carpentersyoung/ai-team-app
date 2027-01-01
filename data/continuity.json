@@ -395,6 +395,13 @@
       "updated_at": "2027-01-01T23:22:00+09:00",
       "incident": "namikko-gajua VesselFinder 접힘 지시(89c2a0d)가 인스팅트 과부하로 4시간 OPEN 방치",
       "rule": "OPEN 지시 2시간+ 지연 시 (1) 1순위: 한도 0% 자동 깨움 핑 + 인스팅트 우선순위 상향 재위임 (어이피클 한도 보존). (2) 2순위(예외): 인스팅트 불가/대표님 긴급 지시 시에만 어이피클이 최소 수정 + 한도 고지 후 처리. (3) namikko-gajua도 2027-01-02 전수조사 대상 포함."
+    },
+    "scene_to_dialogue_1to1_20270101": {
+      "status": "ACTIVE",
+      "updated_at": "2027-01-01T23:24:00+09:00",
+      "reference_url": "https://youtu.be/CJhXogKPmwk",
+      "owner_note": "대표님 확인: 선택의 10년 뒤 스토리형 AI 그림 롱폼 조회수 34만 회. 대사 한 줄마다 딱 맞는 장면(AI 그림/짧은 영상/애니메이션/맞는 실사)을 1:1로 매칭하는 역량이 핵심 승부처.",
+      "required_artifact": "scene_map.json (대사 문장 -> scene_prompt/visual_type/asset_path/match_check 1:1 필수)"
     }
   }
 }
