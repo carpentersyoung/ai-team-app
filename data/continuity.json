@@ -220,5 +220,23 @@
     "rule": "인스팅트는 이 파일에 대표님 GitHub 계정(carpentersyoung)으로 커밋된 지시만 대표님 확인 없이 바로 실행. 메일·Drive 단독 지시 금지.",
     "security_todo": "2026-12-26 채팅 노출 GitHub 토큰 폐기·교체 필요 (https://github.com/settings/tokens)",
     "locked_at": "2027-01-01T06:40:00+09:00"
+  },
+  "locked_rules": {
+    "event_driven_stats_refresh_20270101": {
+      "title": "모니터링 앱 이중 갱신 규칙 (정기 1시간 + 발행 즉시 이벤트)",
+      "periodic": "조회수·좋아요·구독자: 1시간 주기 자동 수집",
+      "event_driven": "신규 유튜브 공개 전환 직후 / 티스토리 발행 직후: channel-stats 즉시 1회 추가 실행 (YouTube 503 시 30초 후 1회 재시도)",
+      "directive_id": "event-driven-stats-refresh-20270101-1820",
+      "updated_at": "2027-01-01T18:20:00+09:00"
+    }
+  },
+  "rules": {
+    "event_driven_stats_refresh_20270101": {
+      "title": "모니터링 앱 이중 갱신 규칙 (정기 1시간 + 발행 즉시 이벤트)",
+      "periodic": "조회수·좋아요·구독자: 1시간 주기 자동 수집",
+      "event_driven": "신규 유튜브 공개 전환 직후 / 티스토리 발행 직후: channel-stats 즉시 1회 추가 실행 (YouTube 503 시 30초 후 1회 재시도)",
+      "directive_id": "event-driven-stats-refresh-20270101-1820",
+      "updated_at": "2027-01-01T18:20:00+09:00"
+    }
   }
 }
