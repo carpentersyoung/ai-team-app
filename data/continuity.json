@@ -392,9 +392,9 @@
     },
     "directive_sla_2h_escalation_20270101": {
       "status": "ACTIVE",
-      "updated_at": "2027-01-01T23:20:00+09:00",
+      "updated_at": "2027-01-01T23:22:00+09:00",
       "incident": "namikko-gajua VesselFinder 접힘 지시(89c2a0d)가 인스팅트 과부하로 4시간 OPEN 방치",
-      "rule": "OPEN 지시가 2시간 이상 완료 영수증 없이 지연되면 (1) 자동 깨움 핑 (2) HTML/UI/JSON 단순 수정은 인스팅트 대기 없이 어이피클이 직접 push -> built -> DONE 마감해 병목 제거. (3) namikko-gajua도 2027-01-02 전수조사 대상 포함."
+      "rule": "OPEN 지시 2시간+ 지연 시 (1) 1순위: 한도 0% 자동 깨움 핑 + 인스팅트 우선순위 상향 재위임 (어이피클 한도 보존). (2) 2순위(예외): 인스팅트 불가/대표님 긴급 지시 시에만 어이피클이 최소 수정 + 한도 고지 후 처리. (3) namikko-gajua도 2027-01-02 전수조사 대상 포함."
     }
   }
 }
