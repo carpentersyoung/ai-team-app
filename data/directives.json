@@ -199,12 +199,14 @@
   },
   {
     "id": "sourcing-16spaces-gap-keywords-20270101-2230",
-    "target": "instinct",
+    "target": "gemini",
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-01T22:30:00+09:00",
     "title": "sourcing-app 16대 공간 빈 10곳 + 고수요 틈새 키워드(냉장고 틈새/세탁기 위 선반) 우선 수집",
-    "instruction": "현재 sourcing-app에는 6/16 공간(100건)만 수집돼 있음. (1) 대표님 지정 고수요 키워드 우선 추가: '냉장고 틈새 수납장', '슬림 틈새 트롤리', '세탁기 위 선반', '세탁실 수납선반' (사이즈·폭 cm 명시형 우선). (2) 빈 10개 공간(거실·현관·책상/데스크테리어·화장대·아이방·원룸틈새·여행·차량/트렁크·공구/창고·반려동물)도 순차 수집해 16/16 공간 채울 것. (3) 반드시 네이버/쿠팡 실제 최저가 verified_sell 대조 후 점수화."
+    "instruction": "현재 sourcing-app에는 6/16 공간(100건)만 수집돼 있음. (1) 대표님 지정 고수요 키워드 우선 추가: '냉장고 틈새 수납장', '슬림 틈새 트롤리', '세탁기 위 선반', '세탁실 수납선반' (사이즈·폭 cm 명시형 우선). (2) 빈 10개 공간(거실·현관·책상/데스크테리어·화장대·아이방·원룸틈새·여행·차량/트렁크·공구/창고·반려동물)도 순차 수집해 16/16 공간 채울 것. (3) 반드시 네이버/쿠팡 실제 최저가 verified_sell 대조 후 점수화.",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "sourcing-verify-top10-market-price-now-20270101-2232",
@@ -213,7 +215,8 @@
     "status": "OPEN",
     "created_at": "2027-01-01T22:32:00+09:00",
     "title": "sourcing-app 시장가 미확인 0/48 해소: 상위 10건 즉시 네이버/쿠팡 최저가 실측",
-    "instruction": "현재 sourcing-app 누적 100건이 모두 verified_sell=null(0/48)로 방치됨. 즉시 우선순위 높은 10건(특히 35408665 5단 시스템선반 등 대표 10건)을 네이버 쇼핑/쿠팡 실제 최저가와 1:1 대조해 verified_sell, compare_url, checked_at, 실제 순기여%를 채워 data/candidates.json과 app/data/candidates.js에 push할 것. (추정가 금지, 비교 불가 상품은 unverified 유지)"
+    "instruction": "현재 sourcing-app 누적 100건이 모두 verified_sell=null(0/48)로 방치됨. 즉시 우선순위 높은 10건(특히 35408665 5단 시스템선반 등 대표 10건)을 네이버 쇼핑/쿠팡 실제 최저가와 1:1 대조해 verified_sell, compare_url, checked_at, 실제 순기여%를 채워 data/candidates.json과 app/data/candidates.js에 push할 것. (추정가 금지, 비교 불가 상품은 unverified 유지)",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "sourcing-naver-api-plus-coupang-top10-20270101-2234",
@@ -222,25 +225,30 @@
     "status": "OPEN",
     "created_at": "2027-01-01T22:34:00+09:00",
     "title": "sourcing-app 시장가 실측 파이프라인 표준 확정 (네이버 API 전수 + TOP 10 쿠팡 더블체크)",
-    "instruction": "대표님 확정 규칙 반영: (1) 네이버 개발자 센터 무료 쇼핑 검색 API 키(NAVER_CLIENT_ID, NAVER_CLIENT_SECRET) 등록 즉시 GitHub Actions로 전 후보 자동 최저가 실측하도록 스크립트·워크플로 준비. (2) 쿠팡은 대량 크롤링 대신 네이버 실측 통과 상위 TOP 5~10 후보만 1:1 웹 더블체크로 검증해 coupang_sell 필드에 기록."
+    "instruction": "대표님 확정 규칙 반영: (1) 네이버 개발자 센터 무료 쇼핑 검색 API 키(NAVER_CLIENT_ID, NAVER_CLIENT_SECRET) 등록 즉시 GitHub Actions로 전 후보 자동 최저가 실측하도록 스크립트·워크플로 준비. (2) 쿠팡은 대량 크롤링 대신 네이버 실측 통과 상위 TOP 5~10 후보만 1:1 웹 더블체크로 검증해 coupang_sell 필드에 기록.",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "tistory-4ch-restock-20270102-1400",
-    "target": "instinct",
+    "target": "mongsil",
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-01T22:50:00+09:00",
     "title": "티스토리 4채널(1·2·4·5호점) 1/2 14:00 자동 발행 재고 4편 즉시 보충",
-    "instruction": "현재 approved/ 통과 재고 0편(1/1 2호점 /2 발행 후 소진). 2027-01-02 14:00 전까지 티스토리 1·2·4·5호점 각 1편(총 4편) 작성 -> 몽실이 검수 -> 발행 가능 인계 완료할 것. (실제 캡처·계산·출처 URL 포함, 개인정보 0글자)"
+    "instruction": "현재 approved/ 통과 재고 0편(1/1 2호점 /2 발행 후 소진). 2027-01-02 14:00 전까지 티스토리 1·2·4·5호점 각 1편(총 4편) 작성 -> 몽실이 검수 -> 발행 가능 인계 완료할 것. (실제 캡처·계산·출처 URL 포함, 개인정보 0글자)",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "longform-pilot-v2-visual-upgrade-20270101-2250",
-    "target": "instinct",
+    "target": "mongsil",
     "priority": "NORMAL",
     "status": "OPEN",
     "created_at": "2027-01-01T22:50:00+09:00",
     "title": "롱폼 파일럿 v2 시각 보강 (검은 텍스트 카드 91% -> 실사/도표/페이드/줄바꿈)",
-    "instruction": "v1 검수 결과 32컷 중 29컷(91%)이 단색 검은 배경 글자 카드로 단조로움. v2에서는 (1) 실사 사진·그래프·간단 도표 비중 50%+로 확대 (2) 0.35초 페이드 + 1.02->1.07 줌 적용 (3) 마지막 컷 '내가 책임질 / 일' 같은 외톨이 줄바꿈 자동 방지 (4) 3x3 시트 + 24MB 이하 미리보기 재납품."
+    "instruction": "v1 검수 결과 32컷 중 29컷(91%)이 단색 검은 배경 글자 카드로 단조로움. v2에서는 (1) 실사 사진·그래프·간단 도표 비중 50%+로 확대 (2) 0.35초 페이드 + 1.02->1.07 줌 적용 (3) 마지막 컷 '내가 책임질 / 일' 같은 외톨이 줄바꿈 자동 방지 (4) 3x3 시트 + 24MB 이하 미리보기 재납품.",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "longform-unlisted-after-qa-only-20270101-2255",
@@ -249,16 +257,19 @@
     "status": "OPEN",
     "created_at": "2027-01-01T22:55:00+09:00",
     "title": "롱폼 영구 납품 규칙: 4단계 검수 통과 -> 유튜브 일부공개(unlisted) 업로드 -> 앱 ⑥ 롱폼 탭 등록",
-    "instruction": "대표님 확정 규칙: (1) 몽실이 4단계 검수 미완료 롱폼은 대표님께 중간 노출 금지. (2) 검수 통과본은 구글 드라이브 MP4 대신 반드시 유튜브 일부공개(unlisted)로 업로드하여 URL로 납품. (3) yt-pipeline-app/app/data/longform.js에 youtube_url, 3x3 시트, 검수 결과를 반영할 것."
+    "instruction": "대표님 확정 규칙: (1) 몽실이 4단계 검수 미완료 롱폼은 대표님께 중간 노출 금지. (2) 검수 통과본은 구글 드라이브 MP4 대신 반드시 유튜브 일부공개(unlisted)로 업로드하여 URL로 납품. (3) yt-pipeline-app/app/data/longform.js에 youtube_url, 3x3 시트, 검수 결과를 반영할 것.",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "tistory-fast-follower-survey-gate-20270101-2300",
-    "target": "instinct",
+    "target": "gemini",
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-01T22:55:00+09:00",
     "title": "티스토리 전 채널도 Fast Follower(2등 전략) 벤치마크 URL·차별점 필수 게이트",
-    "instruction": "대표님 확인 결과 blog-pipeline-app/data/topics.json 24건 중 benchmark_url 근거가 0건임. 앞으로 티스토리 1·2·4·5호점 신규 글은 반드시 (1) 네이버·구글·티스토리 상위 노출 1등 글 URL 1~2개 (2) 검색 수요/최근성 근거 (3) 우리 글만의 +1 차별점(실제 계산·직접 캡처·기한)을 topics.json과 원고 상단에 기록한 뒤 제작할 것. 내일(1/2) 4편 보충부터 즉시 적용."
+    "instruction": "대표님 확인 결과 blog-pipeline-app/data/topics.json 24건 중 benchmark_url 근거가 0건임. 앞으로 티스토리 1·2·4·5호점 신규 글은 반드시 (1) 네이버·구글·티스토리 상위 노출 1등 글 URL 1~2개 (2) 검색 수요/최근성 근거 (3) 우리 글만의 +1 차별점(실제 계산·직접 캡처·기한)을 topics.json과 원고 상단에 기록한 뒤 제작할 것. 내일(1/2) 4편 보충부터 즉시 적용.",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "team-timeslot-split-and-buffer-20270101-2300",
@@ -267,25 +278,30 @@
     "status": "OPEN",
     "created_at": "2027-01-01T22:56:00+09:00",
     "title": "병목 근본 해결: 시간대 분리 + 티스토리 GitHub Actions 서베이 + approved 4편 버퍼",
-    "instruction": "1) 시간대 분리(직렬 충돌 해소): 03:30 티스토리 자동 서베이(GitHub Actions, benchmark_url 필수) -> 04:00~09:00 티스토리 4편 작성·캡처·몽실이 검수 전담 -> 09:00~14:00 유튜브 활성 4채널 쇼츠 + sourcing-app 실측 전담 -> 14:00 동시 자동 발행 및 통합 점검.\n2) blog-pipeline-app용 daily_blog_scout.yml(GitHub Actions) 추가: 상위 노출 1등 URL + 수요 근거 + +1 차별점을 data/topics.json에 매일 적재.\n3) approved/ 버퍼 하한선 4편 고정: 4편 미만이면 자동 HIGH 보충."
+    "instruction": "1) 시간대 분리(직렬 충돌 해소): 03:30 티스토리 자동 서베이(GitHub Actions, benchmark_url 필수) -> 04:00~09:00 티스토리 4편 작성·캡처·몽실이 검수 전담 -> 09:00~14:00 유튜브 활성 4채널 쇼츠 + sourcing-app 실측 전담 -> 14:00 동시 자동 발행 및 통합 점검.\n2) blog-pipeline-app용 daily_blog_scout.yml(GitHub Actions) 추가: 상위 노출 1등 URL + 수요 근거 + +1 차별점을 data/topics.json에 매일 적재.\n3) approved/ 버퍼 하한선 4편 고정: 4편 미만이면 자동 HIGH 보충.",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "batch-draft-bank-decoupled-pipeline-20270101-2305",
-    "target": "instinct",
+    "target": "mongsil",
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-01T23:00:00+09:00",
     "title": "배치·버퍼 방식(유도리 생산): 초안 대량 선행 적재 -> 몽실이 일괄 검수 -> 매일 4편 인출 발행",
-    "instruction": "대표님 확정 운영 원칙(유튜브·티스토리 공통): 하루 4편씩 딱딱 맞춰 당일 생산하지 말고 비동기 분리(Batch + Buffer)로 운영할 것. (1) 초안 공장: 조회수/검색수요 상위 1등 근거 URL부터 나래비 세워, 여력·한도 남을 때 10~20편씩 초안을 미리 draft_bank에 선행 적재. (2) 검수 공장(몽실이): 시간/한도 될 때 쌓인 초안을 일괄 검수하여 approved/에 1~2주치 버퍼 유지. (3) 발행기: 매일 14:00 approved/ 창고에서 4편씩 인출 발행만 수행."
+    "instruction": "대표님 확정 운영 원칙(유튜브·티스토리 공통): 하루 4편씩 딱딱 맞춰 당일 생산하지 말고 비동기 분리(Batch + Buffer)로 운영할 것. (1) 초안 공장: 조회수/검색수요 상위 1등 근거 URL부터 나래비 세워, 여력·한도 남을 때 10~20편씩 초안을 미리 draft_bank에 선행 적재. (2) 검수 공장(몽실이): 시간/한도 될 때 쌓인 초안을 일괄 검수하여 approved/에 1~2주치 버퍼 유지. (3) 발행기: 매일 14:00 approved/ 창고에서 4편씩 인출 발행만 수행.",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "visual-dialogue-match-ai-illust-20270101-2308",
-    "target": "instinct",
+    "target": "gemini",
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-01T23:08:00+09:00",
     "title": "영상 비주얼 영구 규칙: 엉뚱한 스톡 사진 금지 -> 대사에 100% 맞는 AI 맞춤 그림 생성 허용 (레퍼런스 CJhXogKPmwk)",
-    "instruction": "대표님 확정 레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤). 기존 '무조건 실사 사진 1순위' 때문에 대사와 엉뚱하게 안 맞는 스톡 사진이 끼워지는 결함을 금지함. 새 우선순위: (1) 대사에 정확히 맞는 실제 사진이 있으면 사용 (2) 딱 맞는 실사가 없으면 엉뚱한 사진 억지로 넣지 말고, 반드시 대사 장면에 100% 맞는 AI 맞춤 일러스트/그림을 생성해서 삽입 (3) 쇼츠·롱폼 v2 모두 적용, 검수(몽실이)에서 '대사↔이미지 불일치' 즉시 반려. 허용 방식 확장: (a) 대사 맞춤 AI 그림/일러스트 (b) 몽실이로 생성한 짧은 AI 영상 클립 (c) 간단한 애니메이션 컷. (핵심: 엉뚱한 실사 사진보다 대사 일치 100% 우선!)"
+    "instruction": "대표님 확정 레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤). 기존 '무조건 실사 사진 1순위' 때문에 대사와 엉뚱하게 안 맞는 스톡 사진이 끼워지는 결함을 금지함. 새 우선순위: (1) 대사에 정확히 맞는 실제 사진이 있으면 사용 (2) 딱 맞는 실사가 없으면 엉뚱한 사진 억지로 넣지 말고, 반드시 대사 장면에 100% 맞는 AI 맞춤 일러스트/그림을 생성해서 삽입 (3) 쇼츠·롱폼 v2 모두 적용, 검수(몽실이)에서 '대사↔이미지 불일치' 즉시 반려. 허용 방식 확장: (a) 대사 맞춤 AI 그림/일러스트 (b) 몽실이로 생성한 짧은 AI 영상 클립 (c) 간단한 애니메이션 컷. (핵심: 엉뚱한 실사 사진보다 대사 일치 100% 우선!)",
+    "fallback_target": "instinct",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   },
   {
     "id": "yt-scene-map-1to1-story-longform-20270101-2324",
@@ -295,6 +311,7 @@
     "status": "OPEN",
     "created_at": "2027-01-01T23:24:00+09:00",
     "title": "대사↔장면 1:1 매칭 엔진(scene_map.json) + 스토리형 롱폼(CJhXogKPmwk) 포맷 설계",
-    "instruction": "레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤 — 1인칭 현실 스토리 + 대사 100% 일치 AI 그림 롱폼). 기존 약점(대사와 엉뚱한 사진/단색 텍스트 카드 도배)을 해결하기 위해 모든 쇼츠·롱폼 제작 전 scene_map.json(대사 구간별 visual_type[real_photo|ai_illust|mongsil_clip|animation] + 구체 장면 프롬프트 + 자산 경로)을 필수 생성하고, 몽실이 검수 시 불일치 컷이 1개라도 있으면 즉시 반려할 것. 추가로 스토리형 AI 그림 롱폼 1편 포맷 설계안도 함께 작성(target: gemini, 미수신 시 instinct 분담)."
+    "instruction": "레퍼런스: https://youtu.be/CJhXogKPmwk (선택의 10년 뒤 — 1인칭 현실 스토리 + 대사 100% 일치 AI 그림 롱폼). 기존 약점(대사와 엉뚱한 사진/단색 텍스트 카드 도배)을 해결하기 위해 모든 쇼츠·롱폼 제작 전 scene_map.json(대사 구간별 visual_type[real_photo|ai_illust|mongsil_clip|animation] + 구체 장면 프롬프트 + 자산 경로)을 필수 생성하고, 몽실이 검수 시 불일치 컷이 1개라도 있으면 즉시 반려할 것. 추가로 스토리형 AI 그림 롱폼 1편 포맷 설계안도 함께 작성(target: gemini, 미수신 시 instinct 분담).",
+    "rebalanced_at": "2027-01-02T08:03:00+09:00"
   }
 ]
