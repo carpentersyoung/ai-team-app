@@ -266,5 +266,14 @@
     "created_at": "2027-01-01T22:56:00+09:00",
     "title": "병목 근본 해결: 시간대 분리 + 티스토리 GitHub Actions 서베이 + approved 4편 버퍼",
     "instruction": "1) 시간대 분리(직렬 충돌 해소): 03:30 티스토리 자동 서베이(GitHub Actions, benchmark_url 필수) -> 04:00~09:00 티스토리 4편 작성·캡처·몽실이 검수 전담 -> 09:00~14:00 유튜브 활성 4채널 쇼츠 + sourcing-app 실측 전담 -> 14:00 동시 자동 발행 및 통합 점검.\n2) blog-pipeline-app용 daily_blog_scout.yml(GitHub Actions) 추가: 상위 노출 1등 URL + 수요 근거 + +1 차별점을 data/topics.json에 매일 적재.\n3) approved/ 버퍼 하한선 4편 고정: 4편 미만이면 자동 HIGH 보충."
+  },
+  {
+    "id": "batch-draft-bank-decoupled-pipeline-20270101-2305",
+    "target": "instinct",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2027-01-01T23:00:00+09:00",
+    "title": "배치·버퍼 방식(유도리 생산): 초안 대량 선행 적재 -> 몽실이 일괄 검수 -> 매일 4편 인출 발행",
+    "instruction": "대표님 확정 운영 원칙(유튜브·티스토리 공통): 하루 4편씩 딱딱 맞춰 당일 생산하지 말고 비동기 분리(Batch + Buffer)로 운영할 것. (1) 초안 공장: 조회수/검색수요 상위 1등 근거 URL부터 나래비 세워, 여력·한도 남을 때 10~20편씩 초안을 미리 draft_bank에 선행 적재. (2) 검수 공장(몽실이): 시간/한도 될 때 쌓인 초안을 일괄 검수하여 approved/에 1~2주치 버퍼 유지. (3) 발행기: 매일 14:00 approved/ 창고에서 4편씩 인출 발행만 수행."
   }
 ]
