@@ -100,5 +100,11 @@
     "created_at": "2027-01-01T18:44:00+09:00",
     "instruction": "대표님 결정(2027-01-01 18:44 KST): 유튜브 @따라하며배우는AI 채널 운영을 당분간 PAUSE(보류)합니다. 일일 쇼츠 제작·업로드 목표를 5채널 → 4채널(@세상돌아가는꼴tv · @돈이닿는곳 · @justagewell · @조선야사실록tv, 하루 4편)로 조정하고, 모든 주제는 검증된 바이럴 원본 URL·조회수 근거 필수 규칙을 적용해 주세요. (kBMEffCx1xw는 일부 공개 그대로 보류, 공개 전환 금지)",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-domeggook-sync-20270101-1850",
+    "created_at": "2027-01-01T18:50:00+09:00",
+    "instruction": "sourcing-app 도매매 자동 수집 가동 요청: GitHub 앱에 workflows 권한이 없어 push가 막혔습니다. team_inbox에 올린 domeggook-sync.yml을 carpentersyoung/sourcing-app/.github/workflows/domeggook-sync.yml로 반영해 주시거나, 같은 로직으로 도매매 Open API 실측 상품(사진·가격·네이버 순기여율·원본 URL) 10건을 뽑아 team_inbox에 JSON으로 올려 주세요.",
+    "status": "pending"
   }
 ]
