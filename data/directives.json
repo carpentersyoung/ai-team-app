@@ -106,5 +106,11 @@
     "created_at": "2027-01-01T18:50:00+09:00",
     "instruction": "sourcing-app 도매매 자동 수집 가동 요청: GitHub 앱에 workflows 권한이 없어 push가 막혔습니다. team_inbox에 올린 domeggook-sync.yml을 carpentersyoung/sourcing-app/.github/workflows/domeggook-sync.yml로 반영해 주시거나, 같은 로직으로 도매매 Open API 실측 상품(사진·가격·네이버 순기여율·원본 URL) 10건을 뽑아 team_inbox에 JSON으로 올려 주세요.",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-detail-page-pipeline-20270101-1858",
+    "created_at": "2027-01-01T18:58:00+09:00",
+    "instruction": "대표님 위탁판매 파이프라인 최종 목표(2027-01-01 18:58 KST): ① 도매매 Open API로 매일 최소 10건 이상 실측 후보 자동 수집(사진·가격·네이버 순기여율·원본 URL) ② PASS(마진 10%↑) 상품은 판매 개시 전이라도 상세페이지 초안(최상단 실측 규격 카드 가로×세로×높이cm 고정 템플릿)까지 미리 선제작해 '개시 대기' 큐에 적재 ③ 대표님이 스마트스토어·통신판매업 준비 완료 시 즉시 판매 개시할 수 있도록 sourcing-app에 연결해 주세요.",
+    "status": "pending"
   }
 ]

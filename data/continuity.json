@@ -263,6 +263,13 @@
       "permanent_fix": "domeggook-sync.yml을 GitHub에 1회 영구 등록하면 Secret(DOMEGGOOK_OPENAPI_KEY) 기반으로 매일 05:00 KST 완전 자동 실행. 2시간 감시(8번)로 24시간+ 미갱신 시 자동 경보·재지시.",
       "directive_id": "sourcing-domeggook-sync-20270101-1850",
       "updated_at": "2027-01-01T18:55:00+09:00"
+    },
+    "sourcing_daily10_prebuild_detail_20270101": {
+      "title": "위탁판매 일일 10건+ 수집 및 PASS 상세페이지 선제작 파이프라인",
+      "step1": "매일 10건+ 도매매 실측 상품 자동 수집 (사진·가격·네이버 순기여율·원본 링크)",
+      "step2": "PASS(10%↑) 상품은 판매 개시 전이라도 상세페이지 초안(상단 가로×세로×높이cm 규격 카드) 선제작",
+      "step3": "대표님 사업자·스마트스토어 개시 준비 완료 시 바로 업로드",
+      "updated_at": "2027-01-01T18:58:00+09:00"
     }
   }
 }
