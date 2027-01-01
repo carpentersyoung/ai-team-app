@@ -160,5 +160,11 @@
     "created_at": "2027-01-01T20:09:00+09:00",
     "instruction": "대표님 핵심 지적 영구 반영(2027-01-01 20:09 KST): '추정 판매가'로 100점·TOP 5를 매기는 건 가정이 틀린 쓰레기 데이터다. 앞으로 도매꾹 API 수집 후 ① 실제 네이버 쇼핑/쿠팡 동일 상품 최저가 실측 대조가 끝난 항목만 verified_sell(실측 판매가)로 채점·TOP 5 진입 허용 ② 시장가 미확인 항목은 '시장가 검증 대기' 풀로 분리(임의 추정가·가짜 순기여% 표시 금지).",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-domesin-api-ready-20270101-2027",
+    "created_at": "2027-01-01T20:27:00+09:00",
+    "instruction": "도매의신(DOMESIN_API_KEY) GitHub Secrets 등록 완료(sourcing-app, (주)지디티 법인 가입). 기존 도매꾹과 병렬로 도매의신 API(data.domesin.com/API/v13)도 12대 공간별 카테고리 + thumb 포함해 자동 수집 파이프라인에 연결해줘. (주의: 추정 판매가 금지, 네이버/쿠팡 실제 최저가 실측 대조된 verified_sell 항목만 TOP 5 진입!)",
+    "status": "pending"
   }
 ]
