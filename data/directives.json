@@ -166,5 +166,11 @@
     "created_at": "2027-01-01T20:27:00+09:00",
     "instruction": "도매의신(DOMESIN_API_KEY) GitHub Secrets 등록 완료(sourcing-app, (주)지디티 법인 가입). 기존 도매꾹과 병렬로 도매의신 API(data.domesin.com/API/v13)도 12대 공간별 카테고리 + thumb 포함해 자동 수집 파이프라인에 연결해줘. (주의: 추정 판매가 금지, 네이버/쿠팡 실제 최저가 실측 대조된 verified_sell 항목만 TOP 5 진입!)",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-3-suppliers-live-20270101-2040",
+    "created_at": "2027-01-01T20:40:00+09:00",
+    "instruction": "🎉 3대 도매처 GitHub Secrets 등록 100% 완료(sourcing-app): ① DOMEGGOOK_OPENAPI_KEY ② DOMESIN_API_KEY((주)지디티 법인, data.domesin.com/API/v13) ③ OWNERCLAN_ID + OWNERCLAN_PW((주)지디티 법인 판매사, auth.ownerclan.com/auth -> api.ownerclan.com/v1/graphql). 세 곳 모두 12대 공간별 카테고리 × thumb 대표 썸네일 포함해 병렬 누적 수집 파이프라인 연결해줘. (필수: 추정 판매가·가짜 순기여% 금지, 실제 네이버/쿠팡 최저가 대조된 verified_sell 항목만 TOP 5 진입! sourcing-app/app/index.html f61ed5e 리디자인 유지하고 데이터 파일만 갱신!)",
+    "status": "pending"
   }
 ]
