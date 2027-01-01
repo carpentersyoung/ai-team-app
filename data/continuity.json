@@ -389,6 +389,12 @@
       "status": "ACTIVE",
       "updated_at": "2027-01-01T23:11:00+09:00",
       "rule": "대화에서 합의·결정된 내용은 대표님께 어디에 넣을지 묻지 말고, 어이피클이 4개 앱(ai-team-app, yt-pipeline-app, blog-pipeline-app, sourcing-app) 중 영향받는 모든 앱을 스스로 판별해 전부 push -> built 확인 -> 커밋 SHA 보고까지 마친 뒤에만 완료라고 말한다."
+    },
+    "directive_sla_2h_escalation_20270101": {
+      "status": "ACTIVE",
+      "updated_at": "2027-01-01T23:20:00+09:00",
+      "incident": "namikko-gajua VesselFinder 접힘 지시(89c2a0d)가 인스팅트 과부하로 4시간 OPEN 방치",
+      "rule": "OPEN 지시가 2시간 이상 완료 영수증 없이 지연되면 (1) 자동 깨움 핑 (2) HTML/UI/JSON 단순 수정은 인스팅트 대기 없이 어이피클이 직접 push -> built -> DONE 마감해 병목 제거. (3) namikko-gajua도 2027-01-02 전수조사 대상 포함."
     }
   }
 }
