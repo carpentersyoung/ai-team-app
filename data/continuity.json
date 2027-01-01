@@ -433,6 +433,13 @@
       "qa_gate": "4-step Cross-QA stays mandatory before auto-publish",
       "rule": "당분간 위탁판매와 유튜브 롱폼은 전면 정지(PAUSE). 티스토리 4채널과 유튜브 활성 4채널 쇼츠는 하루 4편 상한 없이 4개 단위로 계속 생산·4단계 검수 통과 즉시 자동 발행(하루 몇 개 생산되는지 실측).",
       "batch_unit": 4
+    },
+    "ai_polling_architecture_20270102": {
+      "updated_at": "2027-01-02T08:14:00+09:00",
+      "gemini": "5분 자동 라우터(check.sh)가 OPEN target=gemini를 team_inbox/제미나이_지시_*.md로 업로드 → 2분 릴레이 실행",
+      "mongsil": "시간당 예약 루틴으로 team_inbox + ai-team-app/data/directives.json(target=mongsil) 자동 폴링 → 4개 단위 일괄 검수 (서버 rclone 경로 · PAUSE 축 스킵 · 실시간/분 단위 불가)",
+      "instinct": "5분 감시로 directives.json(target=instinct) 실행 → 실제 제작/업로드/DONE 마감",
+      "owner_touches": 0
     }
   }
 }
