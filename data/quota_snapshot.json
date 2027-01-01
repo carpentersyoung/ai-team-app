@@ -1,50 +1,37 @@
 {
-  "updated_at": "2027-01-01T04:09:06+09:00",
-  "note": "Drive team_inbox/quota_all.json 실측 동기화 (개인정보 0글자)",
-  "members": [
-    {
-      "id": "pickle",
-      "name": "어이피클",
-      "remaining_pct": 98,
-      "cycle": "일간 · 매일 04:00 KST 리셋",
-      "measured_at": "2027-01-01 04:08 KST",
-      "stale": false,
-      "state": "active",
-      "ecg": "green",
-      "current_job": "신년 1강~7강 + 50편 글감표 완료 · 14:00 통합 개편 대기"
+  "services": {
+    "gemini": {
+      "measured_at": "2027-01-01T04:08:01+09:00",
+      "period": "현재 사용량",
+      "remaining_percent": 100,
+      "reset": "1월 1일 오전 6:18 초기화 (주간 1% 사용, 1월 5일 오후 7:18 초기화)",
+      "source": "학교 태블릿 제미나이 앱 실측",
+      "used_percent": 0
     },
-    {
-      "id": "gemini",
-      "name": "제미나이 (Gemini)",
-      "remaining_pct": 100,
-      "cycle": "무료 · 1월 1일 오전 6:18 초기화 (주간 1% 사용, 1월 5일 오후 7:18 초기화)",
-      "measured_at": "2027-01-01 04:08 KST",
-      "stale": false,
-      "state": "active",
-      "ecg": "green",
-      "current_job": "2분 자동 릴레이 정상 (04:27 GAS 초안 · 05:36 50편 완료)"
+    "instinct": {
+      "measured_at": "2026-12-27T04:23:00+09:00",
+      "period": "일간",
+      "remaining_percent": 98.2,
+      "reset": "매일 자정 리셋",
+      "source": "인스팅트 보고(team_inbox instinct_quota.json)",
+      "used_percent": 1.8
     },
-    {
-      "id": "instinct",
-      "name": "인스팅트",
-      "remaining_pct": 98.2,
-      "cycle": "일간 · 12/27 구버전(실측 필요)",
-      "measured_at": "2026-12-27 04:23 KST",
-      "stale": true,
-      "state": "stalled",
-      "ecg": "gray",
-      "current_job": "테슬라 BMW·핸들 수정본 대기 (04:26 재기동 메일 발송)"
+    "muse": {
+      "used_percent": 97,
+      "remaining_percent": 3,
+      "period": "주간",
+      "reset": "2027-01-01 11:25 KST",
+      "measured_at": "2027-01-01T10:58:06+09:00",
+      "source": "몽실이 주간 한도"
     },
-    {
-      "id": "muse",
-      "name": "몽실이 (뮤즈)",
-      "remaining_pct": 5,
-      "cycle": "주간 · 오늘 11:25 KST 리셋",
-      "measured_at": "2027-01-01 04:09 KST",
-      "stale": false,
-      "state": "active",
-      "ecg": "green",
-      "current_job": "11:25 주간 한도 리셋 대기"
+    "pickle": {
+      "used_percent": 59,
+      "remaining_percent": 41,
+      "period": "일간",
+      "reset": "매일 새벽 4시에 한도가 초기화돼요",
+      "measured_at": "2027-01-01T10:56:18+09:00",
+      "source": "학교 태블릿 피클 앱 실측"
     }
-  ]
+  },
+  "updated_at": "2027-01-01T10:58:06+09:00"
 }
