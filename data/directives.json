@@ -257,5 +257,14 @@
     "created_at": "2027-01-01T22:55:00+09:00",
     "title": "티스토리 전 채널도 Fast Follower(2등 전략) 벤치마크 URL·차별점 필수 게이트",
     "instruction": "대표님 확인 결과 blog-pipeline-app/data/topics.json 24건 중 benchmark_url 근거가 0건임. 앞으로 티스토리 1·2·4·5호점 신규 글은 반드시 (1) 네이버·구글·티스토리 상위 노출 1등 글 URL 1~2개 (2) 검색 수요/최근성 근거 (3) 우리 글만의 +1 차별점(실제 계산·직접 캡처·기한)을 topics.json과 원고 상단에 기록한 뒤 제작할 것. 내일(1/2) 4편 보충부터 즉시 적용."
+  },
+  {
+    "id": "team-timeslot-split-and-buffer-20270101-2300",
+    "target": "instinct",
+    "priority": "HIGH",
+    "status": "OPEN",
+    "created_at": "2027-01-01T22:56:00+09:00",
+    "title": "병목 근본 해결: 시간대 분리 + 티스토리 GitHub Actions 서베이 + approved 4편 버퍼",
+    "instruction": "1) 시간대 분리(직렬 충돌 해소): 03:30 티스토리 자동 서베이(GitHub Actions, benchmark_url 필수) -> 04:00~09:00 티스토리 4편 작성·캡처·몽실이 검수 전담 -> 09:00~14:00 유튜브 활성 4채널 쇼츠 + sourcing-app 실측 전담 -> 14:00 동시 자동 발행 및 통합 점검.\n2) blog-pipeline-app용 daily_blog_scout.yml(GitHub Actions) 추가: 상위 노출 1등 URL + 수요 근거 + +1 차별점을 data/topics.json에 매일 적재.\n3) approved/ 버퍼 하한선 4편 고정: 4편 미만이면 자동 HIGH 보충."
   }
 ]
