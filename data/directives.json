@@ -172,5 +172,11 @@
     "created_at": "2027-01-01T20:40:00+09:00",
     "instruction": "🎉 3대 도매처 GitHub Secrets 등록 100% 완료(sourcing-app): ① DOMEGGOOK_OPENAPI_KEY ② DOMESIN_API_KEY((주)지디티 법인, data.domesin.com/API/v13) ③ OWNERCLAN_ID + OWNERCLAN_PW((주)지디티 법인 판매사, auth.ownerclan.com/auth -> api.ownerclan.com/v1/graphql). 세 곳 모두 12대 공간별 카테고리 × thumb 대표 썸네일 포함해 병렬 누적 수집 파이프라인 연결해줘. (필수: 추정 판매가·가짜 순기여% 금지, 실제 네이버/쿠팡 최저가 대조된 verified_sell 항목만 TOP 5 진입! sourcing-app/app/index.html f61ed5e 리디자인 유지하고 데이터 파일만 갱신!)",
     "status": "pending"
+  },
+  {
+    "id": "sourcing-dual-track-assortment-20270101-2043",
+    "created_at": "2027-01-01T20:43:00+09:00",
+    "instruction": "대표님 전략 영구 반영(2027-01-01 20:43 KST): '수납의 모든 것'은 ① 고마진 효자 라인(실측 TOP 5, 순기여 10%+)과 ② 12대 공간별 풀카탈로그 구색 라인(마진이 얇아도 전문몰 신뢰·묶음구매 확보)을 함께 가져간다. 도매꾹·도매의신·오너클랜 3곳 수집 시 12대 공간별 빈칸이 없도록 골고루 채워줘.",
+    "status": "pending"
   }
 ]
