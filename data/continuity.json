@@ -256,6 +256,13 @@
       ],
       "daily_target": 4,
       "updated_at": "2027-01-01T18:44:00+09:00"
+    },
+    "sourcing_auto_sync_watch_20270101": {
+      "title": "sourcing-app 도매매 자동 수집 영구 가동·정지 감시",
+      "root_cause": "GitHub 앱 통합 권한에 workflows 쓰기 권한이 없어 .github/workflows/domeggook-sync.yml push 거절됨",
+      "permanent_fix": "domeggook-sync.yml을 GitHub에 1회 영구 등록하면 Secret(DOMEGGOOK_OPENAPI_KEY) 기반으로 매일 05:00 KST 완전 자동 실행. 2시간 감시(8번)로 24시간+ 미갱신 시 자동 경보·재지시.",
+      "directive_id": "sourcing-domeggook-sync-20270101-1850",
+      "updated_at": "2027-01-01T18:55:00+09:00"
     }
   }
 }
