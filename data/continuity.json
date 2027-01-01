@@ -243,6 +243,19 @@
       "rule": "Daily Viral Topic Scout 등에서 조회수가 이미 터진 원본 쇼츠 URL·조회수 근거 없이는 제작 착수 금지. 훅·주제·구조를 그대로 벤치마킹하고 대본·시각자료만 재제작.",
       "subtitle_fix": "1:1 사진창 하단과 @채널명 사이 정중앙(+20~30px 아래) · 화면 가로 정중앙(x=50%) 정렬 · 2줄 이내",
       "updated_at": "2027-01-01T18:41:00+09:00"
+    },
+    "yt_4ch_active_ai_paused_20270101": {
+      "active_channels": [
+        "@세상돌아가는꼴tv",
+        "@돈이닿는곳",
+        "@justagewell",
+        "@조선야사실록tv"
+      ],
+      "paused_channels": [
+        "@따라하며배우는AI"
+      ],
+      "daily_target": 4,
+      "updated_at": "2027-01-01T18:44:00+09:00"
     }
   }
 }
