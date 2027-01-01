@@ -237,6 +237,12 @@
       "event_driven": "신규 유튜브 공개 전환 직후 / 티스토리 발행 직후: channel-stats 즉시 1회 추가 실행 (YouTube 503 시 30초 후 1회 재시도)",
       "directive_id": "event-driven-stats-refresh-20270101-1820",
       "updated_at": "2027-01-01T18:20:00+09:00"
+    },
+    "viral_only_topic_ban_original_20270101": {
+      "title": "조회수 검증된 인기 쇼츠 벤치마킹 전용 (자체 창작 주제 금지)",
+      "rule": "Daily Viral Topic Scout 등에서 조회수가 이미 터진 원본 쇼츠 URL·조회수 근거 없이는 제작 착수 금지. 훅·주제·구조를 그대로 벤치마킹하고 대본·시각자료만 재제작.",
+      "subtitle_fix": "1:1 사진창 하단과 @채널명 사이 정중앙(+20~30px 아래) · 화면 가로 정중앙(x=50%) 정렬 · 2줄 이내",
+      "updated_at": "2027-01-01T18:41:00+09:00"
     }
   }
 }
