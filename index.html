@@ -208,11 +208,11 @@
     var box = document.getElementById('wlBars');
     if(!box) return;
     function heatStyle(pct, isLeader){
-      if(isLeader) return 'background:linear-gradient(145deg,rgba(251,191,36,0.20),rgba(217,119,6,0.08));border:1px solid rgba(251,191,36,0.45);';
-      if(pct >= 50) return 'background:linear-gradient(145deg,rgba(239,68,68,0.34),rgba(185,28,28,0.16));border:1px solid rgba(248,113,113,0.65);';
-      if(pct >= 20) return 'background:linear-gradient(145deg,rgba(14,165,233,0.30),rgba(16,185,129,0.16));border:1px solid rgba(56,189,248,0.58);';
-      if(pct > 0) return 'background:linear-gradient(145deg,rgba(56,189,248,0.16),rgba(30,41,59,0.65));border:1px solid rgba(96,165,250,0.36);';
-      return 'background:linear-gradient(145deg,rgba(71,85,105,0.28),rgba(15,23,42,0.75));border:1px solid rgba(148,163,184,0.28);';
+      if(isLeader) return 'background:linear-gradient(145deg,rgba(245,158,11,0.58),rgba(180,83,9,0.42));border:2px solid #fbbf24;box-shadow:0 4px 14px rgba(245,158,11,0.22);';
+      if(pct >= 50) return 'background:linear-gradient(145deg,rgba(220,38,38,0.72),rgba(153,27,27,0.56));border:2px solid #f87171;box-shadow:0 4px 14px rgba(239,68,68,0.28);';
+      if(pct >= 20) return 'background:linear-gradient(145deg,rgba(2,132,199,0.68),rgba(5,150,105,0.52));border:2px solid #38bdf8;box-shadow:0 4px 14px rgba(14,165,233,0.25);';
+      if(pct > 0) return 'background:linear-gradient(145deg,rgba(37,99,235,0.50),rgba(30,64,175,0.38));border:2px solid #60a5fa;';
+      return 'background:linear-gradient(145deg,rgba(71,85,105,0.62),rgba(30,41,59,0.78));border:2px solid #94a3b8;';
     }
     function stateTag(pct, isLeader){
       if(isLeader) return '<span style="color:#fde68a;font-size:10px;font-weight:700;">총괄 조율</span>';
