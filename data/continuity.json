@@ -1,6 +1,6 @@
 {
   "schema_version": 3.14,
-  "updated_at": "2027-01-02T14:21:00+09:00",
+  "updated_at": "2027-01-02T14:35:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -545,6 +545,23 @@
       "status": "ACTIVE",
       "resumed_at": "2027-01-02T14:21:00+09:00",
       "note": "유튜브 API v3 롤링 순위 보드 완료 후 대표님 재개 지시. 위탁판매 ACTIVE(네이버 블로그·롱폼·AI채널은 PAUSE 유지)."
+    },
+    "viral_ranking_formula_v2_20270102": {
+      "status": "ACTIVE",
+      "version": "v2",
+      "formula": "(views / max(age_days, 1)^0.7) * (1 + 10*like_ratio + 40*comment_ratio)",
+      "lookback_days": {
+        "@돈이닿는곳": 7,
+        "@세상돌아가는꼴tv": 7,
+        "@justagewell": 14,
+        "@조선야사실록tv": 14
+      },
+      "industry_refs": [
+        "SOKU metrics (OS/VS/VPS/VPH)",
+        "TubeMind Outlier Calculator",
+        "usecos VPH+Outlier+VSR guide"
+      ],
+      "planned_v3": "Add VSR (views/subscribers >= 3x) and Channel Median Outlier (>= 5x) to neutralize large-channel bias."
     }
   }
 }
