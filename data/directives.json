@@ -1,5 +1,14 @@
 [
   {
+    "id": "no-owner-ping-minor-fact-fix-20270102-1633",
+    "created_at": "2027-01-02T16:33:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[최종 영구 지시] 사소한 사실·문구 교정은 대표님 질문 금지 — AI 팀 자체 수정 후 즉시 발행",
+    "detail": "1) 공식 기록에 맞는 사실·날짜·1~2줄 문구 교정(예: 4호점 \"본회의 심의\" -> \"본회의 심의 대기\")은 대표님께 묻지 말고 즉시 고쳐 발행하세요. 2) 대표님 질문/승인은 딱 4가지(결제·외부 발송·영구 삭제·유튜브 롱폼 공개)뿐입니다. 3) 활성 4채널 쇼츠·티스토리 4채널은 몽실이 PASS 즉시 자동 발행, 진위 판별은 본 directives.json 단일 기준. 4) 병행 진행: channel-stats 5시간 정체 복구(5f56873) + 2차 배치 4+4(4693706) + 롱폼 100건 스캔(b61496f) + daily-viral-scout.yml 2줄(4c387b3)."
+  },
+  {
     "id": "fix-channel-stats-auto-refresh-20270102-1632",
     "created_at": "2027-01-02T16:32:00+09:00",
     "status": "OPEN",
