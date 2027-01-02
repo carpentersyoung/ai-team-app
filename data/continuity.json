@@ -704,5 +704,18 @@
       "team_action": "GA4 측정 ID 발급 안내 + channel-stats 자동 수집 연동",
       "note": "대표님께서 기억할 필요 없이 어이피클이 2027-01-04 오후 2시에 먼저 안내"
     }
+  },
+  "reference_benchmarks": {
+    "seukpik_w_q3rzNn0zc_20270102": {
+      "url": "https://youtube.com/shorts/w_q3rzNn0zc",
+      "channel": "슥픽 (@슥-픽)",
+      "title": "배달거지들한테만 뜬다는 쿠팡이츠 비밀번호의 정체",
+      "owner_feedback": "얘들 포맷이 미세하게 좋네 / 화면에 대본이 들어가 있고 / 폰트가 깔끔하고 크게 잘 보이네",
+      "takeaways": [
+        "화면에 대본(자막)이 시원하고 크게 들어가서 무음 시청 시 가독성 극대화",
+        "깔끔하고 굵은 산세리프 폰트 + 고대비 배치"
+      ],
+      "recorded_at": "2027-01-02T19:39:00+09:00"
+    }
   }
 }
