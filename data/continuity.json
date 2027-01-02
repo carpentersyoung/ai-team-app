@@ -703,6 +703,13 @@
       "owner_action": "학교 PC 크롬에서 티스토리 4곳 플러그인 -> Google Analytics(GA4) 측정 ID 입력 (5분)",
       "team_action": "GA4 측정 ID 발급 안내 + channel-stats 자동 수집 연동",
       "note": "대표님께서 기억할 필요 없이 어이피클이 2027-01-04 오후 2시에 먼저 안내"
+    },
+    "monthly_roundup_longform_20270102": {
+      "channel": "@세상돌아가는꼴tv",
+      "cadence": "월 1회 (말일 또는 익월 초)",
+      "format": "그 달 조회수 TOP 5~7 검증 쇼츠 합본 (16:9 + 새 오프닝 + 브릿지 + 끝 요약)",
+      "first_episode_example": "2027년 1월 대한민국 이슈 TOP 7",
+      "recorded_at": "2027-01-02T20:01:00+09:00"
     }
   },
   "reference_benchmarks": {
