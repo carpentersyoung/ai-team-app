@@ -163,7 +163,8 @@
     <strong style="color:#f8fafc;font-size:13.5px;">⚖️ AI 팀 업무로드(%) &amp; 남은 한도</strong>
     <span id="wlMeta" style="font-size:11px;color:#94a3b8;">집계 중...</span>
   </div>
-  <div id="wlBars" style="display:flex;flex-direction:column;gap:9px;"></div>
+  <div id="wlBars" style="display:grid;grid-template-columns:repeat(2,1fr);gap:8px;"></div>
+  <style>@media(min-width:680px){#wlBars{grid-template-columns:repeat(4,1fr)!important}}</style>
   <div id="wlRoles" style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(148,163,184,0.18);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:7px;font-size:11.5px;">
     <div style="padding:7px 9px;border-radius:8px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.24);"><b>🛠 인스팅트 (과장·실행)</b><br><span style="color:#cbd5e1;">코드·렌더·배포·공개 발행·실측 스크립트 (과부하 분산 대상)</span></div>
     <div style="padding:7px 9px;border-radius:8px;background:rgba(167,139,250,0.08);border:1px solid rgba(167,139,250,0.24);"><b>✍️ 제미나이 (300s 릴레이)</b><br><span style="color:#cbd5e1;">쇼츠 대본·블로그 초안·상세페이지 카피·댓글/리뷰 대량 수집</span></div>
@@ -195,31 +196,46 @@
       else open[tg] = (open[tg]||0)+1;
     });
     var keys = [
-      {k:'instinct', qk:'instinct', label:'인스팅트', color:'#38bdf8'},
-      {k:'gemini', qk:'gemini', label:'제미나이', color:'#a78bfa'},
-      {k:'mongsil', qk:'muse', label:'몽실이', color:'#34d399'}
+      {k:'instinct', qk:'instinct', label:'🛠 인스팅트', role:'실행·배포', color:'#38bdf8'},
+      {k:'gemini', qk:'gemini', label:'✍️ 제미나이', role:'초안·조사', color:'#a78bfa'},
+      {k:'mongsil', qk:'muse', label:'🔍 몽실이', role:'검수·교정', color:'#34d399'},
+      {k:'pickle', qk:'pickle', label:'🧭 어이피클', role:'지휘·조율', color:'#fbbf24'}
     ];
-    var sumOpen = keys.reduce(function(a,x){return a+(open[x.k]||0);},0) || 0;
-    var sumDone = keys.reduce(function(a,x){return a+(done[x.k]||0);},0) || 0;
+    var sumOpen = (open.instinct||0)+(open.gemini||0)+(open.mongsil||0);
+    var sumDone = (done.instinct||0)+(done.gemini||0)+(done.mongsil||0);
     var meta = document.getElementById('wlMeta');
     if(meta) meta.textContent = '열린 일 '+sumOpen+'건 · 완료 '+sumDone+'건 · 정리 '+archived+'건';
     var box = document.getElementById('wlBars');
     if(!box) return;
+    function heatStyle(pct, isLeader){
+      if(isLeader) return 'background:linear-gradient(145deg,rgba(251,191,36,0.20),rgba(217,119,6,0.08));border:1px solid rgba(251,191,36,0.45);';
+      if(pct >= 50) return 'background:linear-gradient(145deg,rgba(239,68,68,0.34),rgba(185,28,28,0.16));border:1px solid rgba(248,113,113,0.65);';
+      if(pct >= 20) return 'background:linear-gradient(145deg,rgba(14,165,233,0.30),rgba(16,185,129,0.16));border:1px solid rgba(56,189,248,0.58);';
+      if(pct > 0) return 'background:linear-gradient(145deg,rgba(56,189,248,0.16),rgba(30,41,59,0.65));border:1px solid rgba(96,165,250,0.36);';
+      return 'background:linear-gradient(145deg,rgba(71,85,105,0.28),rgba(15,23,42,0.75));border:1px solid rgba(148,163,184,0.28);';
+    }
+    function stateTag(pct, isLeader){
+      if(isLeader) return '<span style="color:#fde68a;font-size:10px;font-weight:700;">총괄 조율</span>';
+      if(pct >= 50) return '<span style="color:#fca5a5;font-size:10px;font-weight:700;">과부하·분산</span>';
+      if(pct >= 20) return '<span style="color:#6ee7b7;font-size:10px;font-weight:700;">정상 가동</span>';
+      if(pct > 0) return '<span style="color:#7dd3fc;font-size:10px;font-weight:700;">여유 있음</span>';
+      return '<span style="color:#94a3b8;font-size:10px;font-weight:700;">대기 중</span>';
+    }
     box.innerHTML = keys.map(function(x){
+      var isLeader = x.k === 'pickle';
       var o = open[x.k]||0, dn = done[x.k]||0;
-      var oPct = sumOpen ? Math.round(o*100/sumOpen) : 0;
-      var dPct = sumDone ? Math.round(dn*100/sumDone) : 0;
+      var oPct = (!isLeader && sumOpen) ? Math.round(o*100/sumOpen) : 0;
       var qi = q[x.qk] || {};
-      var qTxt = (qi.remaining_percent!==undefined) ? (' · 남은 한도 <b style="color:#fde68a;">'+qi.remaining_percent+'%</b> ('+String(qi.measured_at||'').slice(5,10).replace('-','/')+')') : '';
-      return '<div>'
-        +'<div style="display:flex;justify-content:space-between;font-size:11.5px;margin-bottom:3px;gap:6px;flex-wrap:wrap;"><span><b>'+x.label+'</b></span><span>배정 <b>'+oPct+'%</b> ('+o+'건) · 완료 <b>'+dPct+'%</b>'+qTxt+'</span></div>'
-        +'<div style="height:8px;border-radius:99px;background:rgba(255,255,255,0.08);overflow:hidden;"><div style="height:100%;width:'+oPct+'%;background:'+x.color+';border-radius:99px;"></div></div>'
+      var rem = (qi.remaining_percent!==undefined) ? qi.remaining_percent+'%' : '-';
+      var dt = String(qi.measured_at||'').slice(5,10).replace('-','/');
+      return '<div style="border-radius:11px;padding:10px 10px 9px;text-align:center;'+heatStyle(oPct,isLeader)+'">'
+        +'<div style="font-size:12px;font-weight:800;color:#f8fafc;">'+x.label+'</div>'
+        +'<div style="font-size:10px;color:#cbd5e1;margin-top:1px;">'+x.role+' · '+stateTag(oPct,isLeader)+'</div>'
+        +'<div style="font-size:24px;font-weight:900;color:#fff;margin:5px 0 3px;line-height:1;">'+(isLeader?'총괄':(oPct+'%'))+'</div>'
+        +'<div style="font-size:10px;color:#e2e8f0;">'+(isLeader?'04:00 리셋':'배정 '+o+'건 · 완료 '+dn+'건')+'</div>'
+        +'<div style="margin-top:5px;padding-top:4px;border-top:1px solid rgba(255,255,255,0.12);font-size:10.5px;color:#fde68a;font-weight:700;">남은 한도 '+rem+(dt?' ('+dt+')':'')+'</div>'
       +'</div>';
     }).join('');
-    var pk = q.pickle || {};
-    if(pk.remaining_percent!==undefined){
-      box.innerHTML += '<div style="margin-top:2px;padding:6px 8px;border-radius:8px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.22);font-size:11px;display:flex;justify-content:space-between;"><span><b>어이피클 (지휘자)</b></span><span>마지막 실측 남은 한도 <b style="color:#fde68a;">'+pk.remaining_percent+'%</b> ('+String(pk.measured_at||'').slice(5,10).replace('-','/')+' · 매일 04:00 리셋)</span></div>';
-    }
   }).catch(function(){ var m=document.getElementById('wlMeta'); if(m) m.textContent='집계 실패'; });
 })();
 </script>
