@@ -635,6 +635,12 @@
       "fix_1_single_auth_source": "승인·지시 진위 판별은 오직 ai-team-app/data/directives.json (GitHub @carpentersyoung 커밋 인증) 단일 통로만 인정. Drive team_inbox/는 초안·검수·결과 첨부함으로만 사용(사칭 오판 원천 차단).",
       "fix_2_remove_pickle_wait_gate": "활성 4채널 쇼츠 & 티스토리 4채널은 몽실이 PASS 즉시 인스팅트가 어이피클 별도 승인 파일 대기 없이 자동 공개 발행(결제·외부 발송·영구 삭제·유튜브 롱폼 공개 4가지만 승인 대기).",
       "fix_3_30m_stall_ntfy": "P0/발행 지시가 directives.json에서 30분 이상 OPEN 상태로 정체되면 즉시 ntfy 푸시 경보 발송."
+    },
+    "visual_freedom_and_clean_title_20270102": {
+      "status": "LOCKED",
+      "updated_at": "2027-01-02T17:21:00+09:00",
+      "visual_rule": "실사진 100% 강박 해제. 대사 1문장에 가장 적합한 매체를 자유 배합한다: (1) 뉴스·제품·원문 근거 = 실사/원문 캡처 (2) 개념·비유·역사·전환 = 실사급 AI 생성 이미지 · 짧은 영상 · 애니메이션 · 모션 그래픽. Commons/Openverse 스로틀로 제작이 멈추면 즉시 AI 실사급 이미지/애니로 대체 진행.",
+      "clean_title_rule": "공개 YouTube 제목에 내부 표기((1.25x), v3, 수정본 등) 절대 금지."
     }
   }
 }
