@@ -606,7 +606,20 @@
       "display": "0-100 relative score + tierBadge(80/50/25) + top comment questions",
       "target_output": "yt-pipeline-app/data/longform_candidates_latest.json (4ch x 25 = 100)",
       "ui": "[쇼츠 | 롱폼] toggle in yt-pipeline-app topic board",
-      "note": "8분 이상 필터 = 유튜브 중간 광고(mid-roll) 수익화 기준"
+      "note": "8분 이상 필터 = 유튜브 중간 광고(mid-roll) 수익화 기준",
+      "reproducibility_gate": {
+        "pass_formats": [
+          "AI 그림/일러스트 스토리형(CJhXogKPmwk)",
+          "자료·표·기사 캡처 해설형",
+          "자체 검증 쇼츠 9~10편 브리핑 합본형(새 오프닝·브릿지·16:9·요약 필수)"
+        ],
+        "reject_formats": [
+          "현장 실화 촬영 영상 중심",
+          "TV·방송 뉴스 클립 재편집",
+          "인물 인터뷰·토크쇼 중심"
+        ],
+        "note": "아무리 조회수가 높아도 AI가 재현 불가한 실화/촬영 영상은 후보에서 제외"
+      }
     }
   }
 }
