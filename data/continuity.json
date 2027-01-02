@@ -619,6 +619,14 @@
           "인물 인터뷰·토크쇼 중심"
         ],
         "note": "아무리 조회수가 높아도 AI가 재현 불가한 실화/촬영 영상은 후보에서 제외"
+      },
+      "visual_mix_architecture": {
+        "status": "LOCKED",
+        "updated_at": "2027-01-02T15:16:00+09:00",
+        "reference": "https://youtu.be/CJhXogKPmwk (선택의 10년 뒤 · 25:35 · 34만회 · AI 그림/애니메이션 전용)",
+        "engine": "scene_map.json (대사 1문장 = 1장면: real_photo | ai_illust | mongsil_clip | animation)",
+        "practical_mix_rule": "10분 롱폼 80~120컷 기준: 핵심 전환 장면 15~20컷에 AI 그림/짧은 영상/애니메이션 집중 + 나머지 컷은 대사 일치 실사·원문/표 캡처·모션 배합 (속도·비용·품질 최적화)",
+        "owner_boundary": "임의 포맷 선제 제작 금지 — AI 팀이 AI 재현 가능 100건 스캔 -> 상위 3~5편 해부 -> 매일 자동 생산 가능한 1개 고정 포맷 + 샘플 제안 -> 대표님은 Go/No-Go만 판단"
       }
     }
   }
