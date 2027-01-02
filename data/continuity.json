@@ -710,6 +710,13 @@
       "format": "그 달 조회수 TOP 5~7 검증 쇼츠 합본 (16:9 + 새 오프닝 + 브릿지 + 끝 요약)",
       "first_episode_example": "2027년 1월 대한민국 이슈 TOP 7",
       "recorded_at": "2027-01-02T20:01:00+09:00"
+    },
+    "series_timeline_roundup_idea_20270102": {
+      "channel": "@세상돌아가는꼴tv",
+      "status": "OPTIONAL_IDEA_PARKED",
+      "concept": "같은 이슈의 검증 쇼츠(예: 대학 총회 시리즈)를 시간순으로 엮어 16:9 타임라인 롱폼으로 합본 (새 오프닝 + 날짜 브릿지 + 끝 요약)",
+      "owner_note": "꼭 하라는 건 아니지만 같은/비슷한 주제를 여러 개 시간별로 묶는 것도 괜찮겠네",
+      "recorded_at": "2027-01-02T20:45:00+09:00"
     }
   },
   "reference_benchmarks": {
