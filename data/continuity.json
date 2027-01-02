@@ -1,6 +1,6 @@
 {
   "schema_version": 3.14,
-  "updated_at": "2027-01-01T07:36:00+09:00",
+  "updated_at": "2027-01-02T14:18:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -529,6 +529,17 @@
       "ranking_rule": "Score candidates by YouTube viewCount + likeCount + commentCount (especially comment_to_view_ratio) — same ranked-queue model as consignment sourcing.",
       "production": "Always produce the 3x buffer (12 episodes) strictly from the top-ranked queue downward.",
       "honest_status": "PENDING YOUTUBE_API_KEY (daily_viral_scout.py is still Google News RSS until owner provides key)."
+    },
+    "unified_factory_ui_and_rolling_buffer_20270102": {
+      "status": "ACTIVE",
+      "applies_to": [
+        "yt-pipeline-app",
+        "blog-pipeline-app",
+        "sourcing-app"
+      ],
+      "row_format": "[대표화면/썸네일] · #순위 · 제목/상품명 · 평가점수 · 게시일(MM/DD) · 상태 · 바로가기 링크(보기 ↗)",
+      "list_paging": "1~20위 기본 표시 + 21위 이후 더 보기 ▼ 버튼 펼침",
+      "rolling_buffer": "수집·채점(~100건) → TOP 12(3배수) 선정·장전 → 일일 4건 발행 → 익일 다음 상위 4건 보충"
     }
   }
 }
