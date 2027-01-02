@@ -1,5 +1,14 @@
 [
   {
+    "id": "root-fix-top12-prod-status-sync-20270102",
+    "created_at": "2027-01-02T18:02:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[근본 해결] 쇼츠 제작/검수/발행 시 yt-pipeline-app data/viral_candidates_latest.json(prod_status) 자동 갱신",
+    "detail": "현재 2차 배치 4/4가 이미 v2/종이팩 검수 요청 완료됐는데도 yt-pipeline-app의 제작 진행 카드(12편)는 전부 제작 대기로 고정돼 있습니다. 제작 파이프라인 스크립트가 (1) 착수 시 prod_status=PRODUCING (2) READY_PRIVATE 업로드 시 QA (3) 반려 시 REVISING (4) PASS 시 APPROVED (5) 공개 완료 시 PUBLISHED(live_url)로 data/viral_candidates_latest.json(또는 data/production_state.json)을 자동 push하도록 영구 배관을 연결하세요."
+  },
+  {
     "id": "root-fix-channel-stats-gha-yml-20270102",
     "created_at": "2027-01-02T17:34:00+09:00",
     "status": "DONE",
