@@ -1,5 +1,14 @@
 [
   {
+    "id": "sourcing-resume-20270102-1421",
+    "created_at": "2027-01-02T14:21:00+09:00",
+    "target": "instinct",
+    "priority": "NORMAL",
+    "status": "OPEN",
+    "title": "위탁판매(sourcing-app) 가동 재개 — 실측 시장가 검증 및 공통 1~20위 보드 적용",
+    "details": "대표님 재개 지시(2027-01-02 14:21 KST). sourcing-app 누적 110건 대상 4단계 실측 가격 검증(추정 판매가 금지) 및 unified_factory_ui_and_rolling_buffer_20270102 표준(1~20위 기본 표시 + 21위+ 버튼 펼침) 적용. 쇼츠/티스토리 P0 발행이 1순위, 그 다음 병행."
+  },
+  {
     "id": "yt-rolling-top12-queue-20270102-1411",
     "created_at": "2027-01-02T14:11:00+09:00",
     "target": "instinct",

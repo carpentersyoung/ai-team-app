@@ -1,6 +1,6 @@
 {
   "schema_version": 3.14,
-  "updated_at": "2027-01-02T14:18:00+09:00",
+  "updated_at": "2027-01-02T14:21:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -540,6 +540,11 @@
       "row_format": "[대표화면/썸네일] · #순위 · 제목/상품명 · 평가점수 · 게시일(MM/DD) · 상태 · 바로가기 링크(보기 ↗)",
       "list_paging": "1~20위 기본 표시 + 21위 이후 더 보기 ▼ 버튼 펼침",
       "rolling_buffer": "수집·채점(~100건) → TOP 12(3배수) 선정·장전 → 일일 4건 발행 → 익일 다음 상위 4건 보충"
+    },
+    "sourcing_resumed_20270102": {
+      "status": "ACTIVE",
+      "resumed_at": "2027-01-02T14:21:00+09:00",
+      "note": "유튜브 API v3 롤링 순위 보드 완료 후 대표님 재개 지시. 위탁판매 ACTIVE(네이버 블로그·롱폼·AI채널은 PAUSE 유지)."
     }
   }
 }
