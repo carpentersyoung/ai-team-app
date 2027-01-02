@@ -719,5 +719,21 @@
       ],
       "recorded_at": "2027-01-02T19:39:00+09:00"
     }
+  },
+  "primary_shorts_references": {
+    "seukpik_w_q3rzNn0zc": {
+      "url": "https://youtube.com/shorts/w_q3rzNn0zc",
+      "channel": "슥픽 (@슥-픽)",
+      "title": "배달거지들한테만 뜬다는 쿠팡이츠 비밀번호의 정체",
+      "status": "LOCKED_PRIMARY_REFERENCE_TO_SURPASS",
+      "locked_at": "2027-01-02T19:41:00+09:00",
+      "owner_mandate": "이 영상을 아예 레퍼런스로 박아놔. 이 품질을 넘어서도록 해.",
+      "must_match_and_surpass": [
+        "상단 제목 살짝 더 작게 (가운데 화면·하단 대본 강조)",
+        "화면 대본(자막) 크고 굵고 깔끔한 산세리프 폰트",
+        "대사 한 줄 ↔ 배경화면 1:1 찰떡 매칭 (실사·AI 그림·캡처·짧은 영상 자유 배합)",
+        "넘어설 기준: 1차 원문·수치 근거 + 깔끔한 음량(-14 LUFS) + AI 티 제로 + 더 선명한 비주얼 몰입감"
+      ]
+    }
   }
 }
