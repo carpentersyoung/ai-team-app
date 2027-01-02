@@ -1,5 +1,14 @@
 [
   {
+    "id": "seukpik-micro-format-upgrade-20270102",
+    "title": "[포맷 미세 업그레이드] 3차 배치부터 슥픽(w_q3rzNn0zc) 가독성 3요소 반영",
+    "priority": "HIGH",
+    "target": "instinct",
+    "status": "OPEN",
+    "created_at": "2027-01-02T19:40:00+09:00",
+    "instructions": "sOrw7hhG0Ik 고정 틀 위에 슥픽(w_q3rzNn0zc) 대표님 지정 3요소 반영(3차 배치부터): (1) 상단 제목 글씨 살짝 더 작게 (2) 하단/화면 대본 폰트 크고 굵고 깔끔한 산세리프로 시인성 강화 (3) 대사 한 줄마다 배경화면(실사·AI 그림·캡처·짧은 클립) 1:1 찰떡 매칭. 2차 배치 4편 v3는 이미 PASS이므로 손대지 말고 approved/ 버퍼 저장."
+  },
+  {
     "id": "sourcing-daily-reverse-10kw-20270102",
     "title": "[위탁판매 일일 루틴] 1/4 무료 로그인 직후 매일 10키워드 · 1~3등 역검색 -> sourcing-app 무한 적재",
     "priority": "HIGH",
