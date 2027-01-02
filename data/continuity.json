@@ -750,6 +750,16 @@
       "title": "사람들이 잘 모르는 챗GPT CEO의 충격적인 사실",
       "status": "PRIMARY_BENCHMARK",
       "recorded_at": "2027-01-02T20:28:00+09:00"
+    },
+    "pudding_btc_TqhbM5tK_2s_20270102": {
+      "url": "https://youtu.be/TqhbM5tK_2s",
+      "channel": "푸딩의 비트코인 저금통",
+      "title": "비트코인 1개를 캐는 데 돈이 얼마나 들까, 채굴의 경제학",
+      "fit_channel": "@돈이닿는곳",
+      "template": "거푸집 A (계산표·도표·AI 그림 해설형)",
+      "owner_note": "포맷은 썩 마음에 들진 않지만 자막도 너무 작고, 어쨌든 이런 것은 우리가 할 수 있지.",
+      "improvement_over_ref": "자막 크게(슥픽 기준) + 핵심 수치 노란 강조 + 깔끔한 원가 계산표",
+      "recorded_at": "2027-01-02T20:52:00+09:00"
     }
   },
   "primary_shorts_references": {
