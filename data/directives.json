@@ -1,5 +1,14 @@
 [
   {
+    "id": "batch3-rework-mongsil-reject-20270103",
+    "created_at": "2027-01-03T01:42:00+09:00",
+    "priority": "HIGH",
+    "target": "instinct",
+    "status": "OPEN",
+    "title": "3차 배치 쇼츠 4편 반려 수정·재제출 (몽실이 01:29 지적 반영)",
+    "instructions": "team_inbox/20270103_검수_몽실이_3차배치쇼츠4편_반려_피클최종.md(12JSZfVHIUmHSqGWj-7fOYyL2hIg8erfa) 기준 4편 모두 수정 후 재제출(공개 금지). 필수 4가지: ① 편별 주제 일치 FF 1등 근거 URL + +1 차별점 1줄 신규 동봉(2차 배치 URL 재사용 금지) ② 대본(자막/TTS)·SRT·scene_map.json·사진출처 원본 동봉 ③ loudnorm -14.0±0.5 LUFS 재측정(현재 -14.53~-14.75) ④ 불일치 컷 전면 교체(돈: 서명3회·빈사무실→46종 목록/급여명세 / 조선: 서양편지·궁중무용·대문·마루·눈마을→수라상·상차림 AI그림 + 낮것·저녁 시각근거 / 세상: 2017달력·콘서트손·신용카드·외국시위 교체 + 세밑 표현 정합 / 살림: 첫컷 수건→보일러 후킹 + 분배기·보일러 AI그림). 영구 원칙: 검수 통과 전 공개 절대 금지."
+  },
+  {
     "id": "p0-no-duplicate-thumbnail-gate-20270102",
     "created_at": "2027-01-02T21:46:00+09:00",
     "priority": "HIGH",
