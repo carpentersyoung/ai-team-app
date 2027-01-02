@@ -1,5 +1,14 @@
 [
   {
+    "id": "longform-pilot-1-joseon-27kings-20270102",
+    "title": "[롱폼 1호 파일럿 확정] @조선야사실록tv — '실록으로 그려본 조선 왕 27명의 얼굴'(r6AbcUnUxw4) 구조 해부 + 전면 재작성 대본",
+    "priority": "HIGH",
+    "target": "gemini",
+    "status": "OPEN",
+    "created_at": "2027-01-02T20:36:00+09:00",
+    "instructions": "대표님 위임으로 1호 롱폼 파일럿 선정(속도 100점 · 96만회/7일 · 얼굴 0% · 저작권 안전). 레퍼런스: https://www.youtube.com/watch?v=r6AbcUnUxw4. (1) 훅·전개 순서·챕터 구성 해부 (2) 원문 복붙 0% — 조선왕조실록 1차 출처 기반으로 우리 말투 전면 재작성(8~12분) (3) 거푸집 B(수묵/무협 웹툰풍 AI 컷 + 실록 원문 인용 카드) 1:1 scene_map 설계 (4) 1/4(월) 대표님께 일부공개 샘플 보고 (롱폼 공개는 반드시 대표님 사전 승인!)."
+  },
+  {
     "id": "blog-scout-v2-google-trends-empty-house-20270102",
     "title": "[티스토리 주제 정밀화 v2] 구글 트렌드 RSS + 자동완성 + 유튜브 조회수 교차 + 빈집 점수 4종 풀셋",
     "priority": "HIGH",
