@@ -261,7 +261,7 @@
         +'<div style="font-size:24px;font-weight:900;color:#fff;margin:5px 0 3px;line-height:1;">'+(isLeader?'총괄':(oPct+'%'))+'</div>'
         +'<div style="font-size:10px;color:#e2e8f0;">'+(isLeader?'04:00 리셋':'배정 '+o+'건 · 완료 '+dn+'건')+'</div>'
         +hbBadge
-        +'<div style="margin-top:5px;padding-top:4px;border-top:1px solid rgba(255,255,255,0.12);font-size:10.5px;color:#fde68a;font-weight:700;">남은 한도 '+rem+(dt?' ('+dt+')':'')+'</div>'
+        +'<div style="margin-top:8px;padding:6px 4px;border-radius:10px;background:rgba(0,0,0,0.30);border:1px solid rgba(253,230,138,0.40);line-height:1.15;"><div style="font-size:9.5px;color:#fde68a;font-weight:700;">남은 한도</div><div style="font-size:20px;font-weight:900;color:#fef08a;letter-spacing:-0.4px;margin-top:2px;">'+rem+'</div>'+(dt?'<div style="font-size:9px;color:#cbd5e1;margin-top:2px;">실측 '+dt+'</div>':'')+'</div>'
       +'</div>';
     }).join('');
   }).catch(function(){ var m=document.getElementById('wlMeta'); if(m) m.textContent='집계 실패'; });
