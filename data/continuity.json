@@ -760,6 +760,18 @@
       "owner_note": "포맷은 썩 마음에 들진 않지만 자막도 너무 작고, 어쨌든 이런 것은 우리가 할 수 있지.",
       "improvement_over_ref": "자막 크게(슥픽 기준) + 핵심 수치 노란 강조 + 깔끔한 원가 계산표",
       "recorded_at": "2027-01-02T20:52:00+09:00"
+    },
+    "econ_blueprint_5a7QMkv8RAk_20270102": {
+      "url": "https://youtu.be/5a7QMkv8RAk",
+      "channel": "경제 설계도 (@economyblueprint)",
+      "title": "은퇴 후 1천만 원짜리 집 샀다가 파산 위기? 아무도 말해주지 않는 진실",
+      "fit_channels": [
+        "@돈이닿는곳",
+        "@justagewell"
+      ],
+      "template": "거푸집 A (계산표·도표·AI 그림 스토리 해설형)",
+      "owner_note": "이것도 할 수 있지.",
+      "recorded_at": "2027-01-02T20:54:00+09:00"
     }
   },
   "primary_shorts_references": {
