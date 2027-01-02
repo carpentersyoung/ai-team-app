@@ -652,5 +652,13 @@
         "ai-team-app/data/quota_snapshot.json의 last_seen 수동 고정 금지 -> 실제 활동 시각 자동 갱신"
       ]
     }
+  },
+  "planned_experiments": {
+    "sesang_tv_2per_day_pilot": {
+      "status": "PLANNED_AFTER_STABILIZATION",
+      "channel": "@세상돌아가는꼴tv",
+      "start_condition": "2027-01-04 이후 4채널 × 1편/일 안정 가동 검증 통과 시",
+      "note": "초기 실측 1등(8편 9,436회, 편당 1,180회, 구독 20명). 시사·이슈형 특성상 안정화 이후 이 채널만 오전/저녁 2편/일 A/B 시험."
+    }
   }
 }
