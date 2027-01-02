@@ -2,11 +2,11 @@
   {
     "id": "blog-scout-v2-google-trends-empty-house-20270102",
     "title": "[티스토리 주제 정밀화 v2] 네이버 API + 구글 트렌드 + 빈집(상위 1등 허점·+1 차별점) 점수화 검토",
-    "priority": "NORMAL",
+    "priority": "HIGH",
     "target": "gemini",
     "status": "OPEN",
     "created_at": "2027-01-02T20:08:00+09:00",
-    "instructions": "티스토리는 구글·다음 검색 비중이 크므로 기존 Daily Blog Scout(네이버 검색 API 단독)를 v2로 고도화할 설계안 작성: (1) 구글 트렌드 급상승(무료 RSS/트렌드 피드 — 비공식 차단 리스크 사전 검증) 결합 (2) 네이버 검색 추이 대비 총 문서수 적은 빈집 키워드 우선 (3) 상위 1등 글 URL + +1 차별점(실제 계산/캡처/최신 기한) 필수 첨부."
+    "instructions": "티스토리는 구글·다음 검색 비중이 크므로 기존 Daily Blog Scout(네이버 검색 API 단독)를 v2로 고도화할 설계안 작성: (1) 구글 트렌드 급상승(무료 RSS/트렌드 피드 — 비공식 차단 리스크 사전 검증) 결합 (2) 네이버 검색 추이 대비 총 문서수 적은 빈집 키워드 우선 (3) 상위 1등 글 URL + +1 차별점(실제 계산/캡처/최신 기한) 필수 첨부. | [2027-01-02 20:11 실측 완료] https://trends.google.com/trending/rss?geo=KR -> HTTP 200 (len=15790, 무키·무차단, TOP 10: 보험·한동훈·무역수지·영종도·ces 등). Daily Blog Scout v2에 즉시 결합 가능!"
   },
   {
     "id": "longform-strict-no-face-no-broadcast-20270102",
