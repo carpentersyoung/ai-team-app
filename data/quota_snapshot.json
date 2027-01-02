@@ -9,12 +9,13 @@
       "used_percent": 0
     },
     "instinct": {
-      "measured_at": "2026-12-27T04:23:00+09:00",
+      "measured_at": "2027-01-02T16:08:00+09:00",
+      "last_seen": "2027-01-02T16:08:00+09:00",
       "period": "일간",
-      "remaining_percent": 98.2,
+      "remaining_percent": 69,
       "reset": "매일 자정 리셋",
-      "source": "인스팅트 보고(team_inbox instinct_quota.json)",
-      "used_percent": 1.8
+      "source": "대표님 전달 인스팅트 보고 (16:08 사칭 오판 정정 직전)",
+      "used_percent": 31
     },
     "muse": {
       "used_percent": 1,
@@ -22,6 +23,7 @@
       "period": "주간",
       "reset": "2027-01-08 11:25 KST",
       "measured_at": "2027-01-01T17:58:45+09:00",
+      "last_seen": "2027-01-02T11:34:00+09:00",
       "source": "몽실이 주간 한도"
     },
     "pickle": {
@@ -30,6 +32,7 @@
       "period": "일간",
       "reset": "매일 새벽 4시에 한도가 초기화돼요",
       "measured_at": "2027-01-01T17:56:58+09:00",
+      "last_seen": "2027-01-02T16:12:00+09:00",
       "source": "학교 태블릿 피클 앱 실측"
     }
   },

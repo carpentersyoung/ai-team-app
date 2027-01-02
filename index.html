@@ -228,11 +228,23 @@
       var qi = q[x.qk] || {};
       var rem = (qi.remaining_percent!==undefined) ? qi.remaining_percent+'%' : '-';
       var dt = String(qi.measured_at||'').slice(5,10).replace('-','/');
-      return '<div style="border-radius:11px;padding:10px 10px 9px;text-align:center;'+heatStyle(oPct,isLeader)+'">'
+      var seenIso = qi.last_seen || qi.measured_at || '';
+      var minsAgo = seenIso ? Math.max(0, Math.floor((Date.now() - Date.parse(seenIso))/60000)) : null;
+      var hbBadge = '';
+      if(!isLeader && minsAgo !== null){
+        if(minsAgo >= 90) hbBadge = '<div style="margin-top:4px;padding:2px 6px;border-radius:99px;background:#dc2626;color:#fff;font-size:9.5px;font-weight:800;">🚨 '+minsAgo+'분 무응답 (멈춤)</div>';
+        else if(minsAgo >= 60) hbBadge = '<div style="margin-top:4px;padding:2px 6px;border-radius:99px;background:#d97706;color:#fff;font-size:9.5px;font-weight:800;">⚠️ '+minsAgo+'분 지연</div>';
+        else hbBadge = '<div style="margin-top:4px;padding:2px 6px;border-radius:99px;background:rgba(16,185,129,0.28);color:#6ee7b7;font-size:9.5px;font-weight:700;">● 정상 ('+minsAgo+'분 전)</div>';
+      }
+      var cardStyle = (!isLeader && minsAgo !== null && minsAgo >= 90)
+        ? 'background:linear-gradient(145deg,rgba(185,28,28,0.86),rgba(127,29,29,0.72));border:2px solid #fca5a5;box-shadow:0 0 16px rgba(239,68,68,0.55);'
+        : heatStyle(oPct,isLeader);
+      return '<div style="border-radius:11px;padding:10px 10px 9px;text-align:center;'+cardStyle+'">'
         +'<div style="font-size:12px;font-weight:800;color:#f8fafc;">'+x.label+'</div>'
         +'<div style="font-size:10px;color:#cbd5e1;margin-top:1px;">'+x.role+' · '+stateTag(oPct,isLeader)+'</div>'
         +'<div style="font-size:24px;font-weight:900;color:#fff;margin:5px 0 3px;line-height:1;">'+(isLeader?'총괄':(oPct+'%'))+'</div>'
         +'<div style="font-size:10px;color:#e2e8f0;">'+(isLeader?'04:00 리셋':'배정 '+o+'건 · 완료 '+dn+'건')+'</div>'
+        +hbBadge
         +'<div style="margin-top:5px;padding-top:4px;border-top:1px solid rgba(255,255,255,0.12);font-size:10.5px;color:#fde68a;font-weight:700;">남은 한도 '+rem+(dt?' ('+dt+')':'')+'</div>'
       +'</div>';
     }).join('');
