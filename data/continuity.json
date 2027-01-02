@@ -591,6 +591,22 @@
         "pickle": "대표 응대·부하 재배분·4개 앱 규칙 반영·최종 판정"
       },
       "archived_unset_count": 25
+    },
+    "longform_viral_scout_rules_20270102": {
+      "status": "ACTIVE",
+      "updated_at": "2027-01-02T15:11:00+09:00",
+      "source": "YouTube Data API v3 (videoDuration=medium, >=480s)",
+      "lookback_days": {
+        "@돈이닿는곳": 14,
+        "@세상돌아가는꼴tv": 14,
+        "@justagewell": 30,
+        "@조선야사실록tv": 30
+      },
+      "formula": "(views / max(age_days, 1)^0.7) * (1 + 10*like_ratio + 40*comment_ratio)",
+      "display": "0-100 relative score + tierBadge(80/50/25) + top comment questions",
+      "target_output": "yt-pipeline-app/data/longform_candidates_latest.json (4ch x 25 = 100)",
+      "ui": "[쇼츠 | 롱폼] toggle in yt-pipeline-app topic board",
+      "note": "8분 이상 필터 = 유튜브 중간 광고(mid-roll) 수익화 기준"
     }
   }
 }
