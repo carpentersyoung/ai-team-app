@@ -1,5 +1,14 @@
 [
   {
+    "id": "ruling-bottom-safezone-over-handle-20270102",
+    "created_at": "2027-01-02T18:37:00+09:00",
+    "status": "DONE",
+    "priority": "NORMAL",
+    "target": "all",
+    "title": "[규정 확정] 유튜브 UI 세이프존(0.80~1.0 비움) 우선 · 하단 핸들 표시 규정 폐기",
+    "detail": "몽실이 18:29 질문 확정: 실제 유튜브 UI와 겹치는 하단(0.80~1.0)은 비우는 세이프존 규칙을 최우선으로 하고, 하단 채널명·핸들 강제 표시 규정은 폐기합니다."
+  },
+  {
     "id": "root-fix-top12-prod-status-sync-20270102",
     "created_at": "2027-01-02T18:02:00+09:00",
     "status": "OPEN",
