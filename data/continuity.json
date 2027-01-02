@@ -490,6 +490,37 @@
           "follow": "Documentary pacing, clear source attribution, clean chapter flow."
         }
       ]
+    },
+    "yt_api_v3_and_comment_mining_20270102": {
+      "updated_at": "2027-01-02T12:26:00+09:00",
+      "status": "PENDING_OWNER_KEY_1400",
+      "replaces": "tools/daily_viral_scout.py (currently Google News RSS only — NO YouTube view counts)",
+      "collect": [
+        "viewCount",
+        "likeCount",
+        "commentCount",
+        "comment_to_view_ratio",
+        "top_1_2_comment_questions"
+      ],
+      "note": "saveCount is private for third-party videos in YouTube Data API v3; use commentCount/viewCount ratio + top comment questions as +1 differentiator.",
+      "internal_loop": "Compare own published distribution (1.3x expand / 0.6x shrink) continuously; meaningful statistical power starts around 20-30 videos."
+    },
+    "shorts_reference_metrics_teardown_20270102": {
+      "updated_at": "2027-01-02T12:26:00+09:00",
+      "targets": [
+        "짧주 (@짧은주녑)",
+        "슥픽 (@슥-픽)"
+      ],
+      "quantify_weekly": [
+        "avg_sec_per_cut",
+        "caption_chars_per_line",
+        "source_card_ratio",
+        "first_3s_hook_pattern",
+        "real_vs_ai_visual_mix",
+        "sentence_gap_sec"
+      ],
+      "first_review": "2027-01-03T21:00:00+09:00",
+      "longform_status": "PAUSED_REFERENCE_ONLY (선택의 10년 뒤 · 512LLypVJfQ)"
     }
   }
 }
