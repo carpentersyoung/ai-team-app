@@ -1,5 +1,14 @@
 [
   {
+    "id": "anti-stall-3fixes-permanent-20270102",
+    "created_at": "2027-01-02T16:15:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[영구 규칙] 재발 방지 3대 구조 변경 즉시 적용 (GitHub 단일 진위 · 몽실이 PASS 즉시 자동 발행 · 30분 정체 경보)",
+    "detail": "1) 승인·지시는 오직 ai-team-app/data/directives.json(GitHub 커밋) 기준으로만 진위 판별(Drive 사칭 오판 차단). 2) 활성 4채널 쇼츠·티스토리 4채널은 몽실이 PASS 즉시 어이피클 승인 대기 없이 바로 공개 발행 후 URL 회신. 3) 본 지시 적용 완료 시 directives.json의 해당 항목을 DONE으로 갱신하세요."
+  },
+  {
     "id": "p0-verify-authentic-pickle-approvals-20270102",
     "created_at": "2027-01-02T16:10:00+09:00",
     "status": "OPEN",

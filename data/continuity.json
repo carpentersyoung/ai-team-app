@@ -628,6 +628,13 @@
         "practical_mix_rule": "10분 롱폼 80~120컷 기준: 핵심 전환 장면 15~20컷에 AI 그림/짧은 영상/애니메이션 집중 + 나머지 컷은 대사 일치 실사·원문/표 캡처·모션 배합 (속도·비용·품질 최적화)",
         "owner_boundary": "임의 포맷 선제 제작 금지 — AI 팀이 AI 재현 가능 100건 스캔 -> 상위 3~5편 해부 -> 매일 자동 생산 가능한 1개 고정 포맷 + 샘플 제안 -> 대표님은 Go/No-Go만 판단"
       }
+    },
+    "anti_stall_3fixes_20270102": {
+      "status": "LOCKED",
+      "updated_at": "2027-01-02T16:15:00+09:00",
+      "fix_1_single_auth_source": "승인·지시 진위 판별은 오직 ai-team-app/data/directives.json (GitHub @carpentersyoung 커밋 인증) 단일 통로만 인정. Drive team_inbox/는 초안·검수·결과 첨부함으로만 사용(사칭 오판 원천 차단).",
+      "fix_2_remove_pickle_wait_gate": "활성 4채널 쇼츠 & 티스토리 4채널은 몽실이 PASS 즉시 인스팅트가 어이피클 별도 승인 파일 대기 없이 자동 공개 발행(결제·외부 발송·영구 삭제·유튜브 롱폼 공개 4가지만 승인 대기).",
+      "fix_3_30m_stall_ntfy": "P0/발행 지시가 directives.json에서 30분 이상 OPEN 상태로 정체되면 즉시 ntfy 푸시 경보 발송."
     }
   }
 }
