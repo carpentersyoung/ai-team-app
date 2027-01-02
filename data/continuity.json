@@ -449,11 +449,11 @@
       "rule": "channel-stats·yt-pipeline-app·blog-pipeline-app의 모든 공개 영상/글 목록에는 KST 게시일(MM/DD)을 제목 아래에 필수 표시한다."
     },
     "daily_format_scout_weekly_promote_20270102": {
-      "updated_at": "2027-01-02T12:07:00+09:00",
-      "cadence": "DAILY_COLLECT_WEEKLY_PROMOTE",
-      "daily_task": "Daily Viral Topic Scout (04:00 KST) gathers top-viewed shorts & longform and logs hook (0-3s), cut cadence, visual mix (real photo / AI / graphic), and title pattern without mutating locked templates.",
-      "weekly_task": "Sunday 21:00 KST Kaizen review promotes ONLY 1-2 evidence-backed format upgrades based on 4 objective metrics (views, likes, saves, subscriber growth) to keep A/B attribution clean.",
-      "why": "Daily rule mutation breaks A/B attribution and triggers QA/render regressions; daily collection + weekly promotion builds true self-evolution."
+      "updated_at": "2027-01-02T12:12:00+09:00",
+      "cadence": "DAILY_TOPIC_ONLY_WEEKLY_TOP3_TEARDOWN",
+      "daily_task": "Daily Viral Topic Scout (04:00 KST) scrapes ONLY topic, title, view/sub ratio, and source URL (automated scripts cannot judge real editing rhythm/visual quality).",
+      "weekly_task": "Sunday 21:00 KST Kaizen review directly watches/tears down ONLY the top 3 breakout videos (first 3s hook, cut cadence, real-vs-AI mix) and promotes 1-2 upgrades backed by the 4 objective metrics (views, likes, saves, subscriber growth).",
+      "why": "Avoids survivorship bias / shallow automated format scraping while keeping A/B attribution clean."
     }
   }
 }
