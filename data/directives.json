@@ -1,5 +1,14 @@
 [
   {
+    "id": "p0-buffer-daily-1per-channel-20270102",
+    "created_at": "2027-01-02T18:45:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[발행 속도 고정] 오늘(01/02) 4편 이미 완료 -> 2차 배치 4편 v3는 PASS 후 approved/ 재고 저장 (내일 1편/채널 자동 공개)",
+    "detail": "하루 발행량은 활성 4채널당 매일 1편(총 4편/일)이며, 3배수(12편)는 재고 버퍼입니다. 오늘(01/02)은 1차 4편이 이미 공개 완료되었으므로 2차 배치 4편 v3가 19:30 몽실이 검수 PASS 되더라도 오늘 즉시 중복 공개하지 말고 approved/ 재고 버퍼에 저장한 뒤 내일(01/03) 정시 슬롯부터 채널당 1편씩 자동 공개하세요."
+  },
+  {
     "id": "bundle-3pipes-event-quota-domeggook-20270102",
     "created_at": "2027-01-02T18:39:00+09:00",
     "status": "OPEN",
