@@ -53,7 +53,7 @@
     "target": "gemini",
     "status": "OPEN",
     "created_at": "2027-01-02T19:54:00+09:00",
-    "instructions": "기존 longform_candidates_latest.json(99건)은 KBS 크랩·인물 연설·실물 토크·드라마(야인시대)가 전부 섞여 오판됨. 재스캔 시 반드시 제외: (1) 방송사/언론사/전문 PD 채널(크랩, KBS, SBS, MBC, JTBC 등) (2) 실물 인물 얼굴 출연 토크/연설/리뷰 (3) 드라마/영화/예능 클립. 통과 기준: 얼굴 없는 AI 그림·애니·수묵 웹툰 스토리형(CJhXogKPmwk류) 또는 얼굴 없는 자료·도표·캡처 해설형만."
+    "instructions": "기존 longform_candidates_latest.json(99건)은 KBS 크랩·인물 연설·실물 토크·드라마(야인시대)가 전부 섞여 오판됨. 재스캔 시 반드시 제외: (1) 방송사/언론사/전문 PD 채널(크랩, KBS, SBS, MBC, JTBC 등) (2) 실물 인물 얼굴 출연 토크/연설/리뷰 (3) 드라마/영화/예능 클립. 통과 기준: 얼굴 없는 AI 그림·애니·수묵 웹툰 스토리형(CJhXogKPmwk류) 또는 얼굴 없는 자료·도표·캡처 해설형만. | [2027-01-02 20:54 대표님 정답 시드 채널 3곳] 다음 스캔은 이 3채널과 똑같은 '얼굴 0%·AI 그림/도표/계산 해설형' 채널 위주로만 수집: ① 경제 설계도(@economyblueprint, 5a7QMkv8RAk) ② 푸딩의 비트코인 저금통(TqhbM5tK_2s) ③ 선택의 10년 뒤(CJhXogKPmwk)."
   },
   {
     "id": "seukpik-micro-format-upgrade-20270102",
