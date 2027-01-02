@@ -1,5 +1,14 @@
 [
   {
+    "id": "urgent-publish-batch1-20270102-1406",
+    "created_at": "2027-01-02T14:06:00+09:00",
+    "target": "instinct",
+    "priority": "P0_URGENT",
+    "status": "OPEN",
+    "title": "즉시 실행: 1차 배치 8/8(11:36 승인 완료) 공개 발행 및 URL 영수증 제출",
+    "details": "14:05 실측 기준 2027-01-02 공개 YouTube 쇼츠 0/4, 티스토리 0/4 (2시간 30분 지연). 승인 파일 1ZSDXi9h0phFHLdKx8Xo5OwR9FuICvx5L (티스토리 1·2·4·5호점 + 쇼츠 4편) 즉시 공개 발행하고 실제 URL 8개를 team_inbox 영수증으로 제출하라. 이후 즉시 2차 배치(4+4) 착수. (위탁판매·롱폼 PAUSE 유지)."
+  },
+  {
     "id": "test-ping-20270101-1524",
     "created_at": "2027-01-01T15:24:00+09:00",
     "instruction": "ping",
