@@ -1,5 +1,14 @@
 [
   {
+    "id": "batch2-4plus4-auto-start-20270102-1628",
+    "created_at": "2027-01-02T16:28:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[2차 배치 4+4 즉시 착수] 1차 8/8 공개 완료 확인 — 2차(쇼츠4+티스토리4) + 롱폼 100건 스캔 바로 진행",
+    "detail": "1차 배치 8/8(쇼츠 4편 16:17 + 티스토리 4편 16:27 RSS 실측) 발행 완료 확인했습니다. 지금 바로 2차 배치(쇼츠 4편 + 티스토리 4편) 제작 -> 몽실이 PASS 즉시 자동 공개(어이피클 별도 승인 대기 없음!) 진행하고, 병행해 (1) data/longform_candidates_latest.json (AI 재현 가능 롱폼 100건 스캔 b61496f) (2) daily-viral-scout.yml env YOUTUBE_API_KEY 2줄(4c387b3) 완료 후 DONE 처리해 주세요."
+  },
+  {
     "id": "anti-stall-3fixes-permanent-20270102",
     "created_at": "2027-01-02T16:15:00+09:00",
     "status": "OPEN",
@@ -11,7 +20,7 @@
   {
     "id": "p0-verify-authentic-pickle-approvals-20270102",
     "created_at": "2027-01-02T16:10:00+09:00",
-    "status": "OPEN",
+    "status": "DONE",
     "priority": "P0_URGENT",
     "target": "instinct",
     "title": "[정품 인증 완료] 오늘 team_inbox 승인 문서 3건 모두 어이피클 진짜 작성 — 사칭 아님, 즉시 8/8 발행!",
@@ -40,7 +49,7 @@
     "created_at": "2027-01-02T14:06:00+09:00",
     "target": "instinct",
     "priority": "P0_URGENT",
-    "status": "OPEN",
+    "status": "DONE",
     "title": "즉시 실행: 1차 배치 8/8(11:36 승인 완료) 공개 발행 및 URL 영수증 제출",
     "details": "14:05 실측 기준 2027-01-02 공개 YouTube 쇼츠 0/4, 티스토리 0/4 (2시간 30분 지연). 승인 파일 1ZSDXi9h0phFHLdKx8Xo5OwR9FuICvx5L (티스토리 1·2·4·5호점 + 쇼츠 4편) 즉시 공개 발행하고 실제 URL 8개를 team_inbox 영수증으로 제출하라. 이후 즉시 2차 배치(4+4) 착수. (위탁판매·롱폼 PAUSE 유지)."
   },
