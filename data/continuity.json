@@ -762,5 +762,26 @@
       "owner_note": "역사채널은 좀 다를 수 있겠지만 무협지 만화 같은 스타일이어도 좋고",
       "recorded_at": "2027-01-02T19:43:00+09:00"
     }
+  },
+  "longform_2template_architecture_20270102": {
+    "status": "LOCKED",
+    "cadence": "주력 롱폼 매주 꾸준히 제작 (+ 월 1회 @세상돌아가는꼴tv TOP 5~7 합본은 보너스)",
+    "templates": {
+      "template_A_explainer": {
+        "channels": [
+          "@돈이닿는곳",
+          "@세상돌아가는꼴tv",
+          "@justagewell"
+        ],
+        "style": "얼굴 0% · 방송 클립 0% · 도표·계산표·공문 캡처·AI 그림 해설형 (포맷 공용)"
+      },
+      "template_B_story_webtoon": {
+        "channels": [
+          "@조선야사실록tv"
+        ],
+        "style": "얼굴 0% · AI 수묵/무협 웹툰 스토리형 + 사료 원문 인용 카드 (CJhXogKPmwk 스타일)"
+      }
+    },
+    "recorded_at": "2027-01-02T20:03:00+09:00"
   }
 }
