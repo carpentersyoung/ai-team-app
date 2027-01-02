@@ -1,5 +1,14 @@
 [
   {
+    "id": "p0-fix-403-shorts-joseon-senior-20270102-1719",
+    "created_at": "2027-01-02T17:19:00+09:00",
+    "status": "OPEN",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "title": "[긴급 실측 적발] 오늘 공개된 조선(v_lhqTlhZUU)·노후(1umT9WayZZo) YouTube oEmbed HTTP 403!",
+    "detail": "17:19 KST 실측 결과 돈(CPKyWohOQN8)·세상(N6k1Y98OtCI)은 200 OK 정상 공개이나, 조선(v_lhqTlhZUU)과 노후(1umT9WayZZo)는 HTML title 공란 + oEmbed 403 Forbidden 상태입니다. YouTube Studio에서 두 영상의 실제 공개 상태(비공개/처리중/오류/임베드 차단)를 즉시 확인·공개 전환하고 실제 200 OK 확인 후 DONE 처리하세요."
+  },
+  {
     "id": "batch2-qa-mongsil-20270102",
     "created_at": "2027-01-02T16:36:00+09:00",
     "status": "OPEN",
