@@ -154,15 +154,66 @@
     <header class="topbar">
       <div class="brand">
         <div class="brand-mark" aria-hidden="true">AI</div>
-        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>01/01 · 최신 정리본</span></div>
+        <div class="brand-text"><strong>AI 팀 관리 앱</strong><span>01/02 · 최신 정리본</span></div>
       </div>
       <span class="live-tag">LIVE</span>
     </header>
 <div id="batchScheduleCard" style="max-width:960px;margin:12px auto;padding:12px 14px;border-radius:12px;background:rgba(59,130,246,0.10);border:1px solid rgba(96,165,250,0.35);color:#e2e8f0;font-size:12.5px;line-height:1.55;">
-  <strong style="color:#93c5fd;">⚙️ 공통 공장식 운영 (Fast Follower + 배치·버퍼)</strong><br>
-  • <b>03:30</b> 티스토리 서베이 → <b>04:00~09:00</b> 티스토리 전담 → <b>09:00~14:00</b> 쇼츠 4채널 + 위탁 실측 전담 → <b>14:00</b> 동시 발행<br>
-  • 초안창고(10~20편 선행 적재) → 몽실이 일괄 검수 → <code>approved/</code> 버퍼에서 매일 4편 인출 · 롱폼은 검수 후 <b>유튜브 일부공개</b>
+  <strong style="color:#93c5fd;">⚙️ 공통 공장 운영 (2027-01-02 최신)</strong><br>
+  • <b>04:00 자동 수집:</b> YouTube API v3(<b>100건</b> · 속도 보정 v2 · 7/14일) + NAVER API HUB(티스토리)<br>
+  • <b>활성:</b> 유튜브 쇼츠 4채널 · 티스토리 4채널(<b>자동 공개</b>) · 위탁판매 <b>ACTIVE</b>(v3 BEP)<br>
+  • <b>일시정지(PAUSE):</b> 네이버 블로그 · 유튜브 롱폼 · `@따라하며배우는AI`
 </div>
+
+<div id="workloadShareCard" style="max-width:960px;margin:10px auto 12px;padding:12px 14px;border-radius:12px;background:rgba(15,23,42,0.82);border:1px solid rgba(148,163,184,0.28);color:#e2e8f0;font-size:12px;line-height:1.5;">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+    <strong style="color:#f8fafc;font-size:13.5px;">⚖️ AI 팀 업무분장 &amp; 실시간 배정·완료 비중(%)</strong>
+    <span id="wlMeta" style="font-size:11px;color:#94a3b8;">집계 중...</span>
+  </div>
+  <div id="wlBars" style="display:flex;flex-direction:column;gap:8px;"></div>
+  <div id="wlRoles" style="margin-top:10px;padding-top:9px;border-top:1px solid rgba(148,163,184,0.18);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:7px;font-size:11.5px;">
+    <div style="padding:7px 9px;border-radius:8px;background:rgba(56,189,248,0.08);border:1px solid rgba(56,189,248,0.24);"><b>🛠 인스팅트 (과장·실행)</b><br><span style="color:#cbd5e1;">코드·렌더·배포·공개 발행·실측 스크립트 (과부하 분산 대상)</span></div>
+    <div style="padding:7px 9px;border-radius:8px;background:rgba(167,139,250,0.08);border:1px solid rgba(167,139,250,0.24);"><b>✍️ 제미나이 (300s 릴레이)</b><br><span style="color:#cbd5e1;">쇼츠 대본·블로그 초안·상세페이지 카피·댓글/리뷰 대량 수집</span></div>
+    <div style="padding:7px 9px;border-radius:8px;background:rgba(52,211,153,0.08);border:1px solid rgba(52,211,153,0.24);"><b>🔍 몽실이 (시간당 폴링)</b><br><span style="color:#cbd5e1;">1차 교차검수·불만 리뷰 분석·AI 티 제거·문체 교정</span></div>
+    <div style="padding:7px 9px;border-radius:8px;background:rgba(251,191,36,0.08);border:1px solid rgba(251,191,36,0.24);"><b>🧭 어이피클 (지휘자)</b><br><span style="color:#cbd5e1;">대표 응대·부하 재배분·4개 앱 규칙 반영·최종 판정</span></div>
+  </div>
+</div>
+<script>
+(function(){
+  fetch('data/directives.json?v='+Date.now()).then(function(r){return r.json();}).then(function(d){
+    var items = Array.isArray(d) ? d : (d.directives || d.items || []);
+    var open = {}, done = {}, archived = 0;
+    items.forEach(function(x){
+      var st = String(x.status||'').toUpperCase();
+      var tg = String(x.target||'').toLowerCase();
+      if(st==='ARCHIVED'){ archived++; return; }
+      if(tg!=='instinct' && tg!=='gemini' && tg!=='mongsil') return;
+      if(st==='DONE') done[tg] = (done[tg]||0)+1;
+      else open[tg] = (open[tg]||0)+1;
+    });
+    var keys = [
+      {k:'instinct', label:'인스팅트', color:'#38bdf8'},
+      {k:'gemini', label:'제미나이', color:'#a78bfa'},
+      {k:'mongsil', label:'몽실이', color:'#34d399'}
+    ];
+    var sumOpen = keys.reduce(function(a,x){return a+(open[x.k]||0);},0) || 0;
+    var sumDone = keys.reduce(function(a,x){return a+(done[x.k]||0);},0) || 0;
+    var meta = document.getElementById('wlMeta');
+    if(meta) meta.textContent = '열린 일 '+sumOpen+'건 · 완료 '+sumDone+'건 · 정리됨 '+archived+'건';
+    var box = document.getElementById('wlBars');
+    if(!box) return;
+    box.innerHTML = keys.map(function(x){
+      var o = open[x.k]||0, dn = done[x.k]||0;
+      var oPct = sumOpen ? Math.round(o*100/sumOpen) : 0;
+      var dPct = sumDone ? Math.round(dn*100/sumDone) : 0;
+      return '<div>'
+        +'<div style="display:flex;justify-content:space-between;font-size:11.5px;margin-bottom:3px;"><span><b>'+x.label+'</b></span><span>배정 <b>'+oPct+'%</b> ('+o+'건) · 완료 <b>'+dPct+'%</b> ('+dn+'건)</span></div>'
+        +'<div style="height:8px;border-radius:99px;background:rgba(255,255,255,0.08);overflow:hidden;"><div style="height:100%;width:'+oPct+'%;background:'+x.color+';border-radius:99px;"></div></div>'
+      +'</div>';
+    }).join('');
+  }).catch(function(){ var m=document.getElementById('wlMeta'); if(m) m.textContent='집계 실패'; });
+})();
+</script>
 
 
     <div class="toolbar">

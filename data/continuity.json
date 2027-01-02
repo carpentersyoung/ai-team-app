@@ -1,6 +1,6 @@
 {
   "schema_version": 3.14,
-  "updated_at": "2027-01-02T14:46:00+09:00",
+  "updated_at": "2027-01-02T14:52:00+09:00",
   "mode": "ACTIVE_AUTO_ROUTING",
   "active_banner": "자동 분산 가동 중: 몽실이(9%) → Gemini(100%) 1순위 우회 · 인스팅트 WIP=1 직렬 제한",
   "thresholds": {
@@ -581,6 +581,16 @@
         "2) 경쟁 문서 수 (적을수록 상위 노출 유리)",
         "3) 상위 1등 글 최신도 + Fast Follower(+1 차별점)"
       ]
+    },
+    "workload_share_and_roles_20270102": {
+      "status": "ACTIVE",
+      "roles": {
+        "instinct": "코드·렌더·배포·공개 발행·실측 스크립트 실행 (과부하 분산 대상)",
+        "gemini": "300s 릴레이로 쇼츠 대본·블로그 초안·상세페이지 카피·댓글/리뷰 대량 수집",
+        "mongsil": "시간당 자동 폴링으로 1차 교차검수·불만 리뷰 분석·AI 티 제거·문체 교정",
+        "pickle": "대표 응대·부하 재배분·4개 앱 규칙 반영·최종 판정"
+      },
+      "archived_unset_count": 25
     }
   }
 }

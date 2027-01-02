@@ -46,7 +46,8 @@
     "id": "yt-next-queue-20270101-1724",
     "created_at": "2027-01-01T17:24:00+09:00",
     "instruction": "테슬라 1.25x 미리보기 공개(yt-auth-cleared-20270101-1721) 완료 후 직렬(WIP=1)로 다음 제작을 끊김 없이 이어가 주세요: ① @세상돌아가는꼴tv 대학 총회 후속(kl5G9HsAlnY) 1.25x 배속 재렌더 ② @조선야사실록tv 1탄 흥미 중심 대본 전면 재작성(기존 지루한 대본 폐기, 1.25x) ③ @따라하며배우는AI 1탄(v2, 1.25x) 제작. 각 편은 완성 즉시 3x3 시트 + 영수증 + 미리보기 공개 URL을 team_inbox에 올려 주세요. (최종 유튜브 공개 게시는 대표님 승인 전 금지)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-ui-safezone-20270101-1747",
@@ -60,37 +61,43 @@
     "id": "tesla-safezone-and-caption-20270101-1804",
     "created_at": "2027-01-01T18:04:00+09:00",
     "instruction": "실폰 캡처 검증 결과 조선야사 v3(d22NPwnCeGQ) 세이프존 레이아웃 완벽 통과! ① 남은 테슬라 1.25x(ubMappTHtJo)에도 동일 세이프존(상단 중앙 배지·자막 y=0.745/폭 0.68W·하단 핸들 삭제)을 소급 적용해 재렌더 후 앱·ntfy 경로로 제출해 주세요. ② 사진 우하단 작은 '자료 사진' 문구가 우측 '저장' 버튼에 살짝 걸리므로 다음 렌더부터 좌하단으로 이동해 주세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-golden-balance-20270101-1806",
     "created_at": "2027-01-01T18:06:00+09:00",
     "instruction": "대표님 실폰 피드백(2027-01-01 18:05 KST): ① 테슬라 1.25x(ubMappTHtJo)는 자막이 너무 아래, 조선야사 v3(d22NPwnCeGQ)는 사진까지 위로 너무 붙어 위 여백 부족·아래 여백 과다 → 다음 제작 편부터는 두 버전의 '정확한 중간값'(상단 여백 확보 + 사진 창 살짝 아래 이동 + 자막 y=0.75~0.77 세이프존 + '자료 사진' 좌하단 이동)으로 균형을 맞춰 주세요. ② 대표님 말씀('이번 건은 일단 다 게시하고, 다음번 건은 요거 반영해 · 일단 승인으로 해 놓을게'): 이번 3편(d22NPwnCeGQ·wkqum2Z1qe8·ubMappTHtJo)은 재렌더 없이 그대로 공개 대기/게시 진행 가능(규칙상 최종 공개 버튼은 채팅 확인 범위 확인 후 처리).",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-exact-spec-20270101-1807",
     "created_at": "2027-01-01T18:07:00+09:00",
     "instruction": "대표님 최종 기준 확정(2027-01-01 18:07 KST): 다음 제작 편부터는 '테슬라 1.25x(ubMappTHtJo)' 레이아웃의 상단 여백·헤드라인·사진 창 높이를 그대로 기준으로 삼고, 거기서 ① 자막만 살짝 위로 올려(약 y=0.75~0.77, 우측 버튼 회피) 구독 버튼과 안 겹치게 하고 ② 좌상단 배지 뒤로가기 겹침·맨 아래 핸들 삭제만 적용하세요. (사진 창을 더 위로 올리지 말 것!)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-headline-core-keyword-20270101-1808",
     "created_at": "2027-01-01T18:08:00+09:00",
     "instruction": "대표님 지적(2027-01-01 18:08 KST): '테슬라 이야기인데 왜 제목에 테슬라가 없냐?' → ① 현재 ubMappTHtJo의 유튜브 게시 제목 맨 앞에 핵심어 '테슬라'를 배치해 수정해 주세요(예: '테슬라 1조 달러인데 주가는 내렸다 — 2026년') ② 이후 모든 채널 쇼츠는 화면 큰 헤드라인 2줄과 유튜브 제목 앞 15자 안에 반드시 핵심 주어(기업·인물·사건명)를 넣는 규칙을 gate_short.py에 반영하세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-1to1-photo-format-20270101-1812",
     "created_at": "2027-01-01T18:12:00+09:00",
     "instruction": "대표님 전 채널 공통 쇼츠 포맷 최종 확정(2027-01-01 18:12 KST): ① 위쪽 제목(상단 여백 유지, 좌상단 배지 뒤로가기 회피) ② 가운데 **1:1 정사각형 비율 사진** 그대로 유지(위로 붙이지 말 것!) ③ 아래쪽 **자막만 구독 버튼 안 가리게 살짝 올림**(우측 버튼 회피) ④ 맨 아래 중복 핸들 삭제, '자료 사진' 좌하단 이동. 이번 3편은 그대로 두고 다음 편부터 5개 채널 전부에 예외 없이 적용하세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "yt-publish-3-approved-20270101-1815",
     "created_at": "2027-01-01T18:15:00+09:00",
     "instruction": "대표님이 유튜브_승인기록 GAS 시트(18:02~18:11 KST)와 채팅(#72848·#72962) 양쪽에서 아래 3편을 최종 승인 확정하셨습니다: ① d22NPwnCeGQ (@joseonyasa, 재혼하면 자식이 벌 받았다 v3) ② wkqum2Z1qe8 (@세상돌아가는꼴tv, 대학 총회 논쟁 v4) ③ 1g5VlNenJ-U (@돈이닿는곳, 테슬라 1조 달러인데 주가는 내렸다 v4 — 유튜브 제목 맨 앞에 '테슬라' 포함 확인). 공개 전환 가능 여부를 확인해 주시고, 공개 완료 시 각 공개 URL과 시각 영수증을 team_inbox에 올려 주세요. (다음 제작 편부터는 40e151c 1:1 정사각 사진 포맷 + 자막만 살짝 올림 적용)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "tistory2-gas-v4-publish-20270101-1818",
@@ -104,61 +111,71 @@
     "id": "event-driven-stats-refresh-20270101-1820",
     "created_at": "2027-01-01T18:20:00+09:00",
     "instruction": "대표님 개선 지시(2027-01-01 18:18 KST): 기존 1시간 주기 수집 외에, ① 유튜브 영상 공개 전환 직후 ② 티스토리 글 공개 발행 직후에 channel-stats(모니터링 앱) 수집 스크립트를 즉시 1회 추가 실행해 새 게시물과 조회수가 바로 반영되도록 이벤트 트리거를 연결해 주세요. (YouTube 503 등 일시 오류 시 30초 후 1회 재시도 포함)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "fix-channel-stats-rss-20270101-1828",
     "created_at": "2027-01-01T18:28:00+09:00",
     "instruction": "실측 RSS 대조 버그 2건(channel-stats): ① 네이버 블로그(rss.blog.naver.com/3yearsold_cafe.xml) 실제 1순위 최신 글이 '2026-12-31 22:22 | 공짜로 AI 4명 팀 꾸렸습니다 (월 0원 조직도)' 인데 모니터링 앱이 12.22 구버전을 표시 중 → 최신 RSS 재수집·반영해 주세요 ② 티스토리 1호점 RSS 실제 10건인데 '1호점 · 1편'으로 표시되는 파싱/표기 버그를 수정해 주세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "kakao-cleared-direct-ntfy-20270101-1838",
     "created_at": "2027-01-01T18:38:00+09:00",
     "instruction": "① 대표님이 카카오 2단계 인증을 방금 완료하셨습니다(18:36 KST). 티스토리 2호점 GAS v4 발행을 즉시 이어서 마무리해 주세요. ② 앞으로 카카오 2FA·유튜브 본인 인증(BLOCKED_OWNER)이 뜨는 순간 5분 감지기 기다리지 말고 인스팅트에서 직접 https://ntfy.sh/nmko-alert-c45795f57bb1 로 즉시 HIGH 푸시를 쏴 주세요(0초 지연).",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "shorts-sub-center-topic-gate-20270101-1840",
     "created_at": "2027-01-01T18:40:00+09:00",
     "instruction": "대표님 실폰 피드백 즉시 영구 반영(전 5채널 공통): ① 자막 세로 위치: 1:1 사진창 바로 아래에 너무 바짝 붙어 있으니 사진창 하단과 @채널명 줄 사이의 정중앙 쪽으로 살짝 내려 주세요(+20~30px). ② 자막 가로 정렬: 현재 우측 아이콘 회피 때문에 왼쪽으로 쏠려 보입니다 → 전체 화면 가로 정중앙(center, x=50%) 기준으로 맞추되 줄당 글자 수를 짧게(2줄 이내) 끊어 우측 아이콘과 안 겹치게 수정해 주세요. ③ 주제 게이트 강화(@따라하며배우는AI 포함 전 채널): 'AI 프롬프트, 세 줄만 더하세요' 같은 교과서형·뻔한 일반론 주제는 제작 전 즉시 폐기하고, 실제 숫자·시행착오·반전·돈/시간 절약 증거가 있는 주제만 통과시켜 주세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "viral-only-topic-ban-original-20270101-1841",
     "created_at": "2027-01-01T18:41:00+09:00",
     "instruction": "대표님 주제 선정 절대 규칙(2027-01-01 18:41 KST): 자체 창작·교과서형 주제 영구 금지. 모든 쇼츠 주제는 Daily Viral Topic Scout 등에서 실제로 조회수가 빵 터진 기존 인기 쇼츠(벤치마크 URL·조회수 근거 필수)의 주제·첫 훅·전개 구조를 그대로 벤치마킹해 제작해 주세요(대본·시각자료만 자체 제작). 벤치마크 원본 URL/조회수 근거 없는 주제는 제작 착수 금지.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "pause-ai-yt-channel-20270101-1844",
     "created_at": "2027-01-01T18:44:00+09:00",
     "instruction": "대표님 결정(2027-01-01 18:44 KST): 유튜브 @따라하며배우는AI 채널 운영을 당분간 PAUSE(보류)합니다. 일일 쇼츠 제작·업로드 목표를 5채널 → 4채널(@세상돌아가는꼴tv · @돈이닿는곳 · @justagewell · @조선야사실록tv, 하루 4편)로 조정하고, 모든 주제는 검증된 바이럴 원본 URL·조회수 근거 필수 규칙을 적용해 주세요. (kBMEffCx1xw는 일부 공개 그대로 보류, 공개 전환 금지)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-domeggook-sync-20270101-1850",
     "created_at": "2027-01-01T18:50:00+09:00",
     "instruction": "sourcing-app 도매매 자동 수집 가동 요청: GitHub 앱에 workflows 권한이 없어 push가 막혔습니다. team_inbox에 올린 domeggook-sync.yml을 carpentersyoung/sourcing-app/.github/workflows/domeggook-sync.yml로 반영해 주시거나, 같은 로직으로 도매매 Open API 실측 상품(사진·가격·네이버 순기여율·원본 URL) 10건을 뽑아 team_inbox에 JSON으로 올려 주세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-detail-page-pipeline-20270101-1858",
     "created_at": "2027-01-01T18:58:00+09:00",
     "instruction": "대표님 위탁판매 파이프라인 최종 목표(2027-01-01 18:58 KST): ① 도매매 Open API로 매일 최소 10건 이상 실측 후보 자동 수집(사진·가격·네이버 순기여율·원본 URL) ② PASS(마진 10%↑) 상품은 판매 개시 전이라도 상세페이지 초안(최상단 실측 규격 카드 가로×세로×높이cm 고정 템플릿)까지 미리 선제작해 '개시 대기' 큐에 적재 ③ 대표님이 스마트스토어·통신판매업 준비 완료 시 즉시 판매 개시할 수 있도록 sourcing-app에 연결해 주세요.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "yt-gas-approved-equals-owner-20270101-1903",
     "created_at": "2027-01-01T19:03:00+09:00",
     "instruction": "대표님이 '복붙 전달 없이 일하라'고 명확히 지시하셨습니다. GAS 시트(유튜브_승인기록)에 대표님이 직접 누르신 approved 행(video_id 일치: d22NPwnCeGQ, wkqum2Z1qe8, 1g5VlNenJ-U, 각 18:02~18:11 KST 실측)을 직접 doGet 조회해 검증 가능하시면 그대로 공개 전환 가능 여부를 team_inbox에 회신해 주세요. (하드 가드로 불가하면 기술적 사유 1줄만 기록)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-all-storage-all-suppliers-20270101-1913",
     "created_at": "2027-01-01T19:13:00+09:00",
     "instruction": "대표님 '수납의 모든 것' 수집 확대 지시(2027-01-01 19:13 KST): 단일 품목·단일 도매처 금지. ① 5대 카테고리 병렬 수집: (a) 냉장고·주방·양념통 (b) 욕실·세탁실 틈새 (c) 옷장·리빙박스·서랍 (d) 캠핑 수납·폴딩박스 (e) 선반·팬트리·차고 ② 멀티 도매처 병렬 조사: 도매꾹/도매매 + 오너클랜(API) + 온채널 + 도매토피아 ③ MOQ=1 낱개배송 + 상세이미지 사용허용 + 네이버 실제 최저가 대조 후 100점 TOP 5 누적 채점. 현재 sourcing-app에 15건(6258e38) 실측 반영 완료.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "namikko-gajua-collapse-vesselfinder-20270101-1915",
@@ -172,31 +189,36 @@
     "id": "sourcing-thumb-required-20270101-1926",
     "created_at": "2027-01-01T19:26:00+09:00",
     "instruction": "대표님 UI 확정(2027-01-01 19:26 KST): sourcing-app 누적 1~20위(버튼으로 21~100위 확장) 각 줄에 도매꾹 Open API의 대표 썸네일 URL(thumb 필드)을 반드시 포함해 저장할 것. 현재 UI는 thumb 필드 자동 렌더링 준비 예정.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "naver-blog-pause-20270101-1954",
     "created_at": "2027-01-01T19:54:00+09:00",
     "instruction": "대표님 결정(2027-01-01 19:54 KST): 네이버 블로그는 자동화가 안 돼 지속 가능하지 않으므로 잠정 중단(PAUSE). 신규 네이버 임시저장/초안 제작 중단하고 티스토리 자동 발행·유튜브 활성 4채널·위탁판매 3축에만 리소스 집중.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "yt-4ch-auto-publish-viral-mode-20270101-1955",
     "created_at": "2027-01-01T19:55:00+09:00",
     "instruction": "대표님 영구 자동화 선언(2027-01-01 19:55 KST): ① 활성 4채널 쇼츠(@justagewell · @돈이닿는곳 · @세상돌아가는꼴tv · @조선야사실록tv)는 4단계 교차검수 + 피클 approved 회신 통과 즉시 대표님 사전 검토 대기 없이 자동 공개 게시(대표님이 보시고 수정 필요 시 사후 피드백). ② 모든 주제는 반드시 조회수 폭발 바이럴 원본 서베이(URL·조회수 근거 필수)로만 선정해 조회수 상승에 집중. ③ 네이버 블로그·AI 채널 PAUSE 유지. ④ 티스토리 4채널(1·2·4·5호점)도 자동 발행 유지.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "yt-longform-single-pilot-format-20270101-2000",
     "created_at": "2027-01-01T20:00:00+09:00",
     "instruction": "대표님 결정(2027-01-01 20:00 KST): 숏폼(활성 4채널 4편/일)·티스토리(4편/일) 자동 발행에 계속 최우선 집중. 롱폼은 우선순위를 낮춰 유지하되, 팀이 가장 자신 있는 바이럴 검증 주제 단 1편만 파일럿으로 제작해 포맷(레이아웃·호흡·썸네일·자막·길이)을 확정할 것(공개는 대표님 사전 승인 유지, 3x3 시트 + 24MB 이하 미리보기 MP4 납품).",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-no-fake-sell-price-20270101-2009",
     "created_at": "2027-01-01T20:09:00+09:00",
     "instruction": "대표님 핵심 지적 영구 반영(2027-01-01 20:09 KST): '추정 판매가'로 100점·TOP 5를 매기는 건 가정이 틀린 쓰레기 데이터다. 앞으로 도매꾹 API 수집 후 ① 실제 네이버 쇼핑/쿠팡 동일 상품 최저가 실측 대조가 끝난 항목만 verified_sell(실측 판매가)로 채점·TOP 5 진입 허용 ② 시장가 미확인 항목은 '시장가 검증 대기' 풀로 분리(임의 추정가·가짜 순기여% 표시 금지).",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-domesin-api-ready-20270101-2027",
@@ -210,19 +232,22 @@
     "id": "sourcing-3-suppliers-live-20270101-2040",
     "created_at": "2027-01-01T20:40:00+09:00",
     "instruction": "🎉 3대 도매처 GitHub Secrets 등록 100% 완료(sourcing-app): ① DOMEGGOOK_OPENAPI_KEY ② DOMESIN_API_KEY((주)지디티 법인, data.domesin.com/API/v13) ③ OWNERCLAN_ID + OWNERCLAN_PW((주)지디티 법인 판매사, auth.ownerclan.com/auth -> api.ownerclan.com/v1/graphql). 세 곳 모두 12대 공간별 카테고리 × thumb 대표 썸네일 포함해 병렬 누적 수집 파이프라인 연결해줘. (필수: 추정 판매가·가짜 순기여% 금지, 실제 네이버/쿠팡 최저가 대조된 verified_sell 항목만 TOP 5 진입! sourcing-app/app/index.html f61ed5e 리디자인 유지하고 데이터 파일만 갱신!)",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-dual-track-assortment-20270101-2043",
     "created_at": "2027-01-01T20:43:00+09:00",
     "instruction": "대표님 전략 영구 반영(2027-01-01 20:43 KST): '수납의 모든 것'은 ① 고마진 효자 라인(실측 TOP 5, 순기여 10%+)과 ② 12대 공간별 풀카탈로그 구색 라인(마진이 얇아도 전문몰 신뢰·묶음구매 확보)을 함께 가져간다. 도매꾹·도매의신·오너클랜 3곳 수집 시 12대 공간별 빈칸이 없도록 골고루 채워줘.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-4step-real-price-pipeline-20270101-2051",
     "created_at": "2027-01-01T20:51:00+09:00",
     "instruction": "대표님 최우선 지시(2027-01-01 20:51 KST): 단순 상품 목록 수집으로 끝내지 마라. 수집된 후보(현재 100건+)마다 ① 3대 도매처(도매꾹·도매의신·오너클랜) 동일/유사품 원가 교차 비교 ② 네이버 쇼핑·쿠팡 실제 최저 판매가(verified_sell + 비교 URL) 실측 ③ 택배비·수수료 5.6%·반품충당 1.5% 뺀 진짜 순기여% 산출까지 자동 파이프라인으로 연결해 '근거 확인된 실측가 TOP (0건)'을 실제로 채우기 시작해줘.",
-    "status": "pending"
+    "status": "ARCHIVED",
+    "archived_note": "2027-01-02 정리: 담당 미지정 구형 지시 아카이브(현행 규칙은 continuity.json 통합)"
   },
   {
     "id": "sourcing-16spaces-gap-keywords-20270101-2230",
