@@ -1,12 +1,32 @@
 [
   {
+    "id": "p0-batch3-seukpik-and-latest-gate-20270102",
+    "title": "[재발 방지+3차 착수] 발행 직전 최신 지시(created_at) 확인 게이트 + 3차 배치(슥픽 3요소) 버퍼 보충",
+    "priority": "P0_URGENT",
+    "target": "instinct",
+    "status": "OPEN",
+    "created_at": "2027-01-02T20:39:00+09:00",
+    "instructions": "2차 배치 4편이 19:41 옛 지시로 선공개됨(노출 유지 결정). (1) 발행 직전 directives.json에서 동일 배치 관련 더 최신 created_at 지시 존재 여부 필수 체크 게이트 코드 반영 (2) 3차 배치 4편(슥픽 w_q3rzNn0zc 3요소: 상단 작은 제목+노란 강조+하단 큰 대본+1:1 매칭, 조선 무협/사극풍) 제작해 approved/ 버퍼 보충 (하루 1편/채널 상한 준수 -> 1/3부터 출고)."
+  },
+  {
+    "id": "longform-pilot-1-templateA-elevator-20270102",
+    "title": "[롱폼 1호 파일럿 확정 · 3채널 공용] 추락하는 엘리베이터 생존 자세(stea9WYc0yg) — 거푸집 A",
+    "priority": "HIGH",
+    "target": "gemini",
+    "status": "OPEN",
+    "created_at": "2027-01-02T20:39:00+09:00",
+    "instructions": "대표님 지시: 3채널(@세상돌아가는꼴tv·@돈이닿는곳·@justagewell) 공용 거푸집 A 검증을 위해 1호 파일럿 변경. 레퍼런스: https://www.youtube.com/watch?v=stea9WYc0yg (속도 70점, 28만회/2일, 얼굴 0%·방송 0%). 훅·전개 해부 -> 원문 복붙 0% 전면 재작성(8~12분) -> 도표·AI 단면 그림 scene_map 설계 -> 1/4 쇼츠 3차 배치 완료 후 여유 시간에 일부공개 샘플 보고."
+  },
+  {
     "id": "longform-pilot-1-joseon-27kings-20270102",
     "title": "[롱폼 1호 파일럿 확정] @조선야사실록tv — '실록으로 그려본 조선 왕 27명의 얼굴'(r6AbcUnUxw4) 구조 해부 + 전면 재작성 대본",
     "priority": "HIGH",
     "target": "gemini",
-    "status": "OPEN",
+    "status": "DONE",
     "created_at": "2027-01-02T20:36:00+09:00",
-    "instructions": "대표님 위임으로 1호 롱폼 파일럿 선정(속도 100점 · 96만회/7일 · 얼굴 0% · 저작권 안전). 레퍼런스: https://www.youtube.com/watch?v=r6AbcUnUxw4. (1) 훅·전개 순서·챕터 구성 해부 (2) 원문 복붙 0% — 조선왕조실록 1차 출처 기반으로 우리 말투 전면 재작성(8~12분) (3) 거푸집 B(수묵/무협 웹툰풍 AI 컷 + 실록 원문 인용 카드) 1:1 scene_map 설계 (4) 1/4(월) 대표님께 일부공개 샘플 보고 (롱폼 공개는 반드시 대표님 사전 승인!)."
+    "instructions": "대표님 위임으로 1호 롱폼 파일럿 선정(속도 100점 · 96만회/7일 · 얼굴 0% · 저작권 안전). 레퍼런스: https://www.youtube.com/watch?v=r6AbcUnUxw4. (1) 훅·전개 순서·챕터 구성 해부 (2) 원문 복붙 0% — 조선왕조실록 1차 출처 기반으로 우리 말투 전면 재작성(8~12분) (3) 거푸집 B(수묵/무협 웹툰풍 AI 컷 + 실록 원문 인용 카드) 1:1 scene_map 설계 (4) 1/4(월) 대표님께 일부공개 샘플 보고 (롱폼 공개는 반드시 대표님 사전 승인!).",
+    "closed_at": "2027-01-02T20:39:00+09:00",
+    "resolution": "대표님 지시: 조선야사 전용 대신 3채널 공용 거푸집 A(stea9WYc0yg)로 1호 파일럿 변경"
   },
   {
     "id": "blog-scout-v2-google-trends-empty-house-20270102",
@@ -56,11 +76,13 @@
   {
     "id": "p0-buffer-daily-1per-channel-20270102",
     "created_at": "2027-01-02T18:45:00+09:00",
-    "status": "OPEN",
+    "status": "DONE",
     "priority": "P0_URGENT",
     "target": "instinct",
     "title": "[발행 속도 고정] 오늘(01/02) 4편 이미 완료 -> 2차 배치 4편 v3는 PASS 후 approved/ 재고 저장 (내일 1편/채널 자동 공개)",
-    "detail": "하루 발행량은 활성 4채널당 매일 1편(총 4편/일)이며, 3배수(12편)는 재고 버퍼입니다. 오늘(01/02)은 1차 4편이 이미 공개 완료되었으므로 2차 배치 4편 v3가 19:30 몽실이 검수 PASS 되더라도 오늘 즉시 중복 공개하지 말고 approved/ 재고 버퍼에 저장한 뒤 내일(01/03) 정시 슬롯부터 채널당 1편씩 자동 공개하세요."
+    "detail": "하루 발행량은 활성 4채널당 매일 1편(총 4편/일)이며, 3배수(12편)는 재고 버퍼입니다. 오늘(01/02)은 1차 4편이 이미 공개 완료되었으므로 2차 배치 4편 v3가 19:30 몽실이 검수 PASS 되더라도 오늘 즉시 중복 공개하지 말고 approved/ 재고 버퍼에 저장한 뒤 내일(01/03) 정시 슬롯부터 채널당 1편씩 자동 공개하세요.",
+    "closed_at": "2027-01-02T20:39:00+09:00",
+    "resolution": "2차 배치 4편(zkmME60hjLE/mbysvsFrn4A/Oid0lAgl6xo/8dgXhVQicnY)이 19:41 옛 지시로 이미 공개 완료(oEmbed 200). 노출 유지 결정 -> 3차 배치로 내일 버퍼 보충 + 발행 직전 최신 created_at 확인 게이트 신설"
   },
   {
     "id": "bundle-3pipes-event-quota-domeggook-20270102",
