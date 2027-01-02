@@ -148,6 +148,7 @@
       .team-grid, .app-grid, .rules-grid { grid-template-columns:repeat(2, minmax(0,1fr)); }
     }
   </style>
+<style>@keyframes stallPulse{0%,100%{box-shadow:0 0 6px rgba(239,68,68,0.28);filter:brightness(0.86);}50%{box-shadow:0 0 26px rgba(248,113,113,0.95);filter:brightness(1.22);}}</style>
 </head>
 <body>
   <main class="page">
@@ -237,7 +238,7 @@
         else hbBadge = '<div style="margin-top:4px;padding:2px 6px;border-radius:99px;background:rgba(16,185,129,0.28);color:#6ee7b7;font-size:9.5px;font-weight:700;">● 정상 ('+minsAgo+'분 전)</div>';
       }
       var cardStyle = (!isLeader && minsAgo !== null && minsAgo >= 90)
-        ? 'background:linear-gradient(145deg,rgba(185,28,28,0.86),rgba(127,29,29,0.72));border:2px solid #fca5a5;box-shadow:0 0 16px rgba(239,68,68,0.55);'
+        ? 'background:linear-gradient(145deg,rgba(185,28,28,0.88),rgba(127,29,29,0.74));border:2.5px solid #fca5a5;animation:stallPulse 1.8s ease-in-out infinite;'
         : heatStyle(oPct,isLeader);
       return '<div style="border-radius:11px;padding:10px 10px 9px;text-align:center;'+cardStyle+'">'
         +'<div style="font-size:12px;font-weight:800;color:#f8fafc;">'+x.label+'</div>'
