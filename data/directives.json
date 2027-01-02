@@ -377,7 +377,7 @@
     "priority": "HIGH",
     "status": "OPEN",
     "created_at": "2027-01-02T15:11:00+09:00",
-    "title": "롱폼(8~20분) 바이럴 순위 수집기 추가 + yt-pipeline-app [쇼츠|롱폼] 탭 연동",
-    "instruction": "쇼츠와 동일한 YouTube Data API v3 속도 보정 산식((views/max(age_days,1)^0.7)*(1+10*like_ratio+40*comment_ratio))과 0~100점 환산을 롱폼에도 적용할 것. 조건: videoDuration=medium(4~20분) + 480초(8분) 이상 필터(중간광고 기준), 조사기간 돈·세상 14일 / 살림·역사 30일, 4채널 x 25건 = 약 100건, 상위 댓글 질문 1~2개 포함 -> yt-pipeline-app/data/longform_candidates_latest.json 저장 및 app/index.html 주제 순위에 [쇼츠 | 롱폼] 전환 탭 추가."
+    "title": "[조사 우선] 롱폼(8~20분) AI 재현 가능 100건 스캔 -> 상위 3~5편 해부 -> 1개 포맷 확정",
+    "instruction": "쇼츠와 동일한 YouTube Data API v3 속도 보정 산식((views/max(age_days,1)^0.7)*(1+10*like_ratio+40*comment_ratio))과 0~100점 환산을 롱폼에도 적용할 것. 조건: videoDuration=medium(4~20분) + 480초(8분) 이상 필터(중간광고 기준), 조사기간 돈·세상 14일 / 살림·역사 30일, 4채널 x 25건 = 약 100건, 상위 댓글 질문 1~2개 포함 -> yt-pipeline-app/data/longform_candidates_latest.json 저장 및 app/index.html 주제 순위에 [쇼츠 | 롱폼] 전환 탭 추가. [필수 순서] 임의 롱폼 제작 금지. (1) 실화 촬영/방송 뉴스 클립/인터뷰 중심 영상 제외하고 AI 재현 가능 3유형(AI 그림 스토리형 / 자료·표·기사 캡처 해설형 / 자체 쇼츠 9~10편 합본형)만 남길 것 (2) 살아남은 상위 3~5편의 오프닝 30초·컷 전환 속도·화면 배합·썸네일 해부 (3) 우리 공장이 매일 안정 생산 가능한 1개 고정 포맷 제안서 제출(1/4 이전 완료)."
   }
 ]
